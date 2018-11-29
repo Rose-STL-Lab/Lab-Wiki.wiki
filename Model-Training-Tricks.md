@@ -7,4 +7,4 @@
 # Tensor Methods
 
 
-# Probablistic Inference
+# Probabilistic Inference
