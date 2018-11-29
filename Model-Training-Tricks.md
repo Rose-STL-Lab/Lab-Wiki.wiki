@@ -1,1 +1,10 @@
-# Deep Learning Tricks
+# Deep Learning
+
+
+# Optimization
+
+
+# Tensor Methods
+
+
+# Probablistic Inference
