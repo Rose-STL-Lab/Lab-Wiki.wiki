@@ -7,4 +7,6 @@ Installing CUDA on lab servers [[documentation|install_cuda]]
 
 # Cloud Computing Resources 
 
+- [Google Cloud Platform](https://cloud.google.com/)
 
+- [Amazon Web Service]()
