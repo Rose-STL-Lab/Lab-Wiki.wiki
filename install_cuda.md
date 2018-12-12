@@ -21,8 +21,8 @@ this should return something like
 >Codename:   bionic  
 
 
-There will be several installation options. I have had the best results with **runfile**. Select **runfile** to reveal the download link. You should see something like this:
-[install options](images/cudainstall.png)
+There will be several installation options. I have had the best results with **runfile**. Select **runfile** to reveal the download link. You should see something like this:  
+![Installation options](https://raw.githubusercontent.com/wiki/Rose-ML-Lab/Lab-Wiki/images/cudainstall.png)
 
 ### 1.2 Downloading installation file
 Right click the "Download (xx GB)" icon and click "Copy Link Location" to save the link to your clipboard
