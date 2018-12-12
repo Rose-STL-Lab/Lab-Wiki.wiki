@@ -14,7 +14,7 @@ Installing CUDA on lab servers [[documentation|install_cuda]]
 
 # Research
 ## Deep Learning
- [[Model training tricks|]]
+ [[Tricks|deep_learning]] and tips  for training deep neural networks 
 
 ## Tensor Methods
 
