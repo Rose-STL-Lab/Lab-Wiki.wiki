@@ -22,7 +22,7 @@ this should return something like
 
 
 There will be several installation options. I have had the best results with **runfile**. Select **runfile** to reveal the download link. You should see something like this:
-[install options](cudainstall.png)
+[install options](images/cudainstall.png)
 
 ### 1.2 Downloading installation file
 Right click the "Download (xx GB)" icon and click "Copy Link Location" to save the link to your clipboard
