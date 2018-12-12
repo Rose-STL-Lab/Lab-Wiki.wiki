@@ -44,8 +44,11 @@ Before installing CUDA, run the following commands to update other libraries and
 `sudo sh cuda_10.0.130_410.48_linux-run`
 If you are installing a different version make sure you are calling the correct one. Follow the prompts. Default values/yes can be chosen for everything (**WARNING: this is not the case if you are trying to install an additional (different) version of CUDA than what is already installed**).
 
-### 3.2 Update the PATH
-``
+### 3.2 Update your PATH
+Add these things to your `.bashrc` file:
+
+`export PATH=/usr/local/cuda-10.0/bin${PATH:+:${PATH}}`
+`export LD_LIBRARY_PATH=/usr/local/cuda/lib64:$LD_LIBRARY_PATH`
 
 ### 3.3 Verify the installation
 3.3.1 Check driver and CUDA toolkit
