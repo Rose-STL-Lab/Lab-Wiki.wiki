@@ -37,7 +37,7 @@ For example,
 Before installing CUDA, run the following commands to update other libraries and dependencies  
 `sudo apt-get update`   
 `sudo apt install curl`    
-`sudo apt-get install build-essential gcc g++ make binutils linux-headers-`uname -r``
+``sudo apt-get install build-essential gcc g++ make binutils linux-headers-`uname -r` ``
 
 ## 3. Installing CUDA
 ### 3.1 install CUDA 
