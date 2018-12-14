@@ -4,8 +4,8 @@ This will serve as a knowledge base for the lab members.
 
 # Servers
  ## roselab Clusters: 
-Installing CUDA on lab servers [[documentation|install_cuda]]
-Setting up Python environments: [tips|python_env]
+Installing CUDA on lab servers [[documentation|install_cuda]]  
+Setting up Python environments: [[tips|python_env]]
 
  ## Cloud Computing Resources 
 
