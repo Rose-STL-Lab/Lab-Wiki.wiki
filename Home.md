@@ -18,7 +18,11 @@ Setting up Python environments: [[tips|python_env]]
  [[Tricks|deep_learning]] and tips  for training deep neural networks 
 
 ## Optimization 
-
+Tutorial 
+- [Optimization Methods for Large-Scale Machine Learning](https://arxiv.org/pdf/1606.04838.pdf)
+- [Convex Optimization: Algorithms and Complexity](https://arxiv.org/pdf/1405.4980.pdf)
+- [Distributed Optimization and Statistical Learning via the Alternating Direction Method of Multipliers](https://stanford.edu/class/ee367/reading/admm_distr_stats.pdf)
+- [Non-convex Optimization for Machine Learning](https://arxiv.org/pdf/1712.07897.pdf)
 
 ## Tensor Methods
 
