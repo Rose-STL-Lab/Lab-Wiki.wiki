@@ -6,6 +6,7 @@ This will serve as a knowledge base for the lab members.
  ## roselab Clusters: 
 Installing CUDA on lab servers [[documentation|install_cuda]]  
 Setting up Python environments: [[tips|python_env]]
+
 Installing tensorflow-gpu through conda : [tips](https://www.pugetsystems.com/labs/hpc/Install-TensorFlow-with-GPU-Support-the-Easy-Way-on-Ubuntu-18-04-without-installing-CUDA-1170/)
 
  ## Cloud Computing Resources 
