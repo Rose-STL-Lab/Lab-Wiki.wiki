@@ -27,6 +27,10 @@ Tutorial
 - [Non-convex Optimization for Machine Learning](https://arxiv.org/pdf/1712.07897.pdf)
 
 ## Tensor Methods
+Tutorial
+- [Tensor Decomposition and Application](http://www.cs.cornell.edu/courses/cs6241/2019sp/readings/Kolda-Bader-2008-survey.pdf)
+- [Tensor Decomposition for Signal Processing and Machine Learning](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7891546)
+- [Tucker and Tensor Train](http://www.dm.unibo.it/~simoncin/CIME/vanloan3.pdf)
 
 ## Spatiotemporal Modeling
 
