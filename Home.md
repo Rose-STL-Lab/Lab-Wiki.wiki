@@ -29,3 +29,11 @@ Tutorial
 ## Tensor Methods
 
 ## Spatiotemporal Modeling
+
+
+# Career Advice 
+Advice for early career PhD in CS
+- [Advice for early-stage Ph.D. students
+](http://www.pgbovine.net/early-stage-PhD-advice.htm)
+- [How to Have a Bad Career How to Have a Bad Career
+in Research/Academia in Research/Academia](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.pdf)
