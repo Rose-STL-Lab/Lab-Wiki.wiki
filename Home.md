@@ -1,7 +1,6 @@
-Welcome to the Rose-ML-Lab wiki!
+Welcome to the Spatiotemporal Learning Lab wiki!
 
 This will serve as a knowledge base for the lab members. 
-
 # Servers
  ## roselab Clusters: 
 Installing CUDA on lab servers [[documentation|install_cuda]]  
@@ -35,9 +34,14 @@ Tutorial
 ## Spatiotemporal Modeling
 
 
-# Career Advice 
+# Advice 
+## Career 
 Advice for early career PhD in CS
 - [Advice for early-stage Ph.D. students
 ](http://www.pgbovine.net/early-stage-PhD-advice.htm)
 - [How to Have a Bad Career How to Have a Bad Career
 in Research/Academia in Research/Academia](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.pdf)
+
+## Writing
+- A primer on mathematical writing
+[A Primer of Mathematical Writing](https://arxiv.org/pdf/1612.04888.pdf)
