@@ -43,5 +43,6 @@ Advice for early career PhD in CS
 in Research/Academia in Research/Academia](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.pdf)
 
 ## Writing
-- A primer on mathematical writing
-[A Primer of Mathematical Writing](https://arxiv.org/pdf/1612.04888.pdf)
+Mathematical writing
+- [Mathematical Writing](http://jmlr.csail.mit.edu/reviewing-papers/knuth_mathematical_writing.pdf)
+- [A Primer of Mathematical Writing](https://arxiv.org/pdf/1612.04888.pdf)
