@@ -43,7 +43,7 @@ Tutorial
 # Advice 
 
 Advice for early career PhD in CS
-- Machine Learning Ph.D.(https://80000hours.org/career-reviews/machine-learning-phd/)
+- [Career Review: Machine Learning Ph.D.](https://80000hours.org/career-reviews/machine-learning-phd/)
 - [Advice for early-stage Ph.D. students
 ](http://www.pgbovine.net/early-stage-PhD-advice.htm)
 - [How to Have a Bad Career How to Have a Bad Career
