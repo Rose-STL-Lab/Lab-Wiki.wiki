@@ -2,7 +2,9 @@ Welcome to the Spatiotemporal Learning Lab wiki!
 
 This will serve as a knowledge base for the lab members. 
 # Servers
- ## roselab Clusters: 
+ ## roselab Clusters
+
+ ## Setup environment
 Installing CUDA on lab servers [[documentation|install_cuda]]  
 Setting up Python environments: [[tips|python_env]]
 
