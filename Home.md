@@ -2,7 +2,8 @@ Welcome to the Spatiotemporal Learning Lab wiki!
 
 This will serve as a knowledge base for the lab members. 
 # Servers
- ## roselab Clusters
+ ## Access roselab Clusters
+ssh roselab[1-4].ccs.neu.edu 
 
  ## Setup environment
 Installing CUDA on lab servers [[documentation|install_cuda]]  
