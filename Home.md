@@ -10,9 +10,7 @@ ssh roselab[1-4].ccs.neu.edu
 
 - Setting up Python environments: [[tips|python_env]]
 
-- Installing tensorflow-gpu through conda : [tips](https://www.pugetsystems.com/labs/hpc/Install-TensorFlow-
-
-- with-GPU-Support-the-Easy-Way-on-Ubuntu-18-04-without-installing-CUDA-1170/)
+- Installing tensorflow-gpu through conda : [tips](https://www.pugetsystems.com/labs/hpc/Install-TensorFlow-with-GPU-Support-the-Easy-Way-on-Ubuntu-18-04-without-installing-CUDA-1170/)
 
  ## Cloud Computing Resources 
 
