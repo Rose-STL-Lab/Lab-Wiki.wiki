@@ -1,0 +1,17 @@
+## Deep Learning
+ [[Tricks|deep_learning]] and tips  for training deep neural networks 
+
+## Optimization 
+Tutorial 
+- [Optimization Methods for Large-Scale Machine Learning](https://arxiv.org/pdf/1606.04838.pdf)
+- [Convex Optimization: Algorithms and Complexity](https://arxiv.org/pdf/1405.4980.pdf)
+- [Distributed Optimization and Statistical Learning via the Alternating Direction Method of Multipliers](https://stanford.edu/class/ee367/reading/admm_distr_stats.pdf)
+- [Non-convex Optimization for Machine Learning](https://arxiv.org/pdf/1712.07897.pdf)
+
+## Tensor Methods
+Tutorial
+- [Tensor Decomposition and Application](http://www.cs.cornell.edu/courses/cs6241/2019sp/readings/Kolda-Bader-2008-survey.pdf)
+- [Tensor Decomposition for Signal Processing and Machine Learning](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7891546)
+- [Tucker and Tensor Train](http://www.dm.unibo.it/~simoncin/CIME/vanloan3.pdf)
+
+## Spatiotemporal Modeling
