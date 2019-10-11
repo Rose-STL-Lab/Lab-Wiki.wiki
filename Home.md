@@ -6,4 +6,4 @@ This will serve as a knowledge base for the lab members.
  
 # [Research](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Research)
 
-# Advice 
+# [Advice](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Advice) 
