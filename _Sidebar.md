@@ -1,6 +1,4 @@
-Contents
-
-* [Home](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/)
+Home(https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/)
 
 * [Servers](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Servers)
 
