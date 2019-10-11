@@ -5,6 +5,17 @@ This will serve as a knowledge base for the lab members.
  ## Access roselab Clusters
 ssh roselab[1-4].ccs.neu.edu 
 
+ ## Access Discovery Clusters
+- Request an account [ITS link](https://service.northeastern.edu/tech?id=tech_service&sys_id=76f49ccbdbc3b700a37cd206ca961961)
+
+- ssh your_northeastern_username@login.discovery.neu.edu
+
+ ## Cloud Computing Resources 
+
+- [Google Cloud Platform](https://cloud.google.com/)
+
+- [Amazon Web Service]()
+
  ## Setup environment
 - Installing CUDA on lab servers [[documentation|install_cuda]]  
 
@@ -12,11 +23,7 @@ ssh roselab[1-4].ccs.neu.edu
 
 - Installing tensorflow-gpu through conda : [tips](https://www.pugetsystems.com/labs/hpc/Install-TensorFlow-with-GPU-Support-the-Easy-Way-on-Ubuntu-18-04-without-installing-CUDA-1170/)
 
- ## Cloud Computing Resources 
 
-- [Google Cloud Platform](https://cloud.google.com/)
-
-- [Amazon Web Service]()
 
 # Research
 ## Deep Learning
