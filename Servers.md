@@ -7,6 +7,8 @@
 
 - ssh your_username@login.discovery.neu.edu
 
+- [User Guide](https://cpb-us-w2.wpmucdn.com/express.northeastern.edu/dist/1/43/files/2019/08/GettingStartedGuide-1.pdf)
+
  ## Cloud Computing Resources 
 
 - [Google Cloud Platform](https://cloud.google.com/)
