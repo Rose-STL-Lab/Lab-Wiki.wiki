@@ -1,5 +1,6 @@
 ## Access roselab Clusters
-ssh roselab[1-4].ccs.neu.edu 
+- Request an account from lab IT admin
+- ssh roselab[1-4].ccs.neu.edu 
 
  ## Access Discovery Clusters
 - Request an account [ITS link](https://service.northeastern.edu/tech?id=tech_service&sys_id=76f49ccbdbc3b700a37cd206ca961961)
