@@ -5,7 +5,7 @@
  ## Access Discovery Clusters
 - Request an account [ITS link](https://service.northeastern.edu/tech?id=tech_service&sys_id=76f49ccbdbc3b700a37cd206ca961961)
 
-- ssh your_northeastern_username@login.discovery.neu.edu
+- ssh your_username@login.discovery.neu.edu
 
  ## Cloud Computing Resources 
 
