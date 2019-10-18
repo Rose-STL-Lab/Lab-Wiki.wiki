@@ -10,3 +10,4 @@ in Research/Academia in Research/Academia](https://people.eecs.berkeley.edu/~pat
 Mathematical writing
 - [Mathematical Writing](http://jmlr.csail.mit.edu/reviewing-papers/knuth_mathematical_writing.pdf)
 - [A Primer of Mathematical Writing](https://arxiv.org/pdf/1612.04888.pdf)
+- [How to Write Mathematics](http://www.cs.xu.edu/math/math391/Spring2009/Halmos1.pdf)
