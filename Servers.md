@@ -2,7 +2,7 @@
 - Request an account from lab IT admin
 - ssh your_username@roselab[1-6].ccs.neu.edu 
 - Server Hardware Informations
-* * [roselab1]
+__1. [roselab1]
 
  ## Access Discovery Clusters
 - Request an account [ITS link](https://service.northeastern.edu/tech?id=tech_service&sys_id=76f49ccbdbc3b700a37cd206ca961961)
