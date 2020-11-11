@@ -1,13 +1,20 @@
-Advice for early career Ph.D. in CS
+Advice for Ph.D. Applicants
 - [Career Review: Machine Learning Ph.D.](https://80000hours.org/career-reviews/machine-learning-phd/)
+- [Ph.D. Applications FAQ](https://docs.google.com/document/d/1lT-bsIP0GKfh8l5sQnM2hCzzR9prt-QLx16rimUOdIM/edit)
+
+Advice for early-career Ph.D. in CS
 - [Advice for early-stage Ph.D. students
 ](http://www.pgbovine.net/early-stage-PhD-advice.htm)
 - [How to Have a Bad Career How to Have a Bad Career
 in Research/Academia in Research/Academia](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.pdf)
 - [Graduate Study in the Computer and Mathematical Sciences](http://www.cs.umd.edu/~oleary/gradstudy/gradstudy.html)
 
-
 Mathematical writing
 - [Mathematical Writing](http://jmlr.csail.mit.edu/reviewing-papers/knuth_mathematical_writing.pdf)
 - [A Primer of Mathematical Writing](https://arxiv.org/pdf/1612.04888.pdf)
 - [How to Write Mathematics](http://www.cs.xu.edu/math/math391/Spring2009/Halmos1.pdf)
+- [Google Technical Writing Class](https://developers.google.com/tech-writing/)
+
+Paper rebuttal
+- [Responding to Peer Review] (http://matt.might.net/articles/peer-review-rebuttals/)
+- [How We Write Rebuttals] (https://medium.com/@deviparikh/how-we-write-rebuttals-dc84742fece1)
