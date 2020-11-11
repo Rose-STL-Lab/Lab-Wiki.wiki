@@ -16,5 +16,5 @@ Mathematical writing
 - [Google Technical Writing Class](https://developers.google.com/tech-writing/)
 
 Paper rebuttal
-- [Responding to Peer Review] (http://matt.might.net/articles/peer-review-rebuttals/)
-- [How We Write Rebuttals] (https://medium.com/@deviparikh/how-we-write-rebuttals-dc84742fece1)
+- [Responding to Peer Review](http://matt.might.net/articles/peer-review-rebuttals/)
+- [How We Write Rebuttals](https://medium.com/@deviparikh/how-we-write-rebuttals-dc84742fece1)
