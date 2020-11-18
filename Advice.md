@@ -5,7 +5,7 @@ Advice for Ph.D. Applicants
 Advice for early-career Ph.D. in CS
 - [Advice for early-stage Ph.D. students
 ](http://www.pgbovine.net/early-stage-PhD-advice.htm)
-- [How to Have a Bad Career How to Have a Bad Career
+- [How to Have a Bad Career
 in Research/Academia in Research/Academia](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.pdf)
 - [Graduate Study in the Computer and Mathematical Sciences](http://www.cs.umd.edu/~oleary/gradstudy/gradstudy.html)
 
