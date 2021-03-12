@@ -2,7 +2,7 @@ This is a quick checklist in terms of content, writing, and formatting before su
 
 ## Content
 - Include all important components in the paper 
-> 
+> - Introduction, Related work, Methodology, Theory, Experiments, Conclusion
 
 ## Writing
 
