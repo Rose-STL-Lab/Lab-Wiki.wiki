@@ -4,7 +4,14 @@
 - Server Hardware Information
     * [roselab1]
 
- ## Access Discovery Clusters
+## Access Nautilus Clusters
+- Create an account with [Nautilus](https://nautilus.optiputer.net/)
+- Use your AD account if you are currently a UCSD student
+- Use roseyu as your faculty sponsor name
+- Join DeepForecast namespace 
+
+
+## Access Discovery Clusters
 - Request an account [ITS link](https://service.northeastern.edu/tech?id=tech_service&sys_id=76f49ccbdbc3b700a37cd206ca961961)
 
 - ssh your_username@login.discovery.neu.edu
