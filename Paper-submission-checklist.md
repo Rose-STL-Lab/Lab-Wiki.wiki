@@ -20,16 +20,19 @@ This is a quick checklist in terms of content, writing, and formatting before su
   - Simplify notations and avoid introducing unnecessary symbols/equations
 ## Writing
 - **Introduction**
-  - Motivate the problem (Why)
-  - Explain the problem (What)
-  - Specify the fundamental challenges 
-  - Summarize your solution (How)
+  - Motivate the problem (Why is your research important)
+  - Explain the problem (What is your research problem)
+  - Discuss the state of the art (What has been done prior to your work)
+  - Specify the fundamental challenges (Why prior work still does not solve the problem)
+  - Summarize your solution (How does your solution address the challenges)
 - **Methodology Writing**
   - Define the problem rigorously
   - Specify what is the input and output
   - Include a figure to explain the high-level idea  
+  - Explain the high-level idea and zoom-in in on each component
 ## Formatting
 - **Length**
   - Put only one main idea per paragraph
+  - Summarize the main idea in the beginning sentence of the paragraph 
   - Aim for 3-5 sentences per paragraph
-  - 
+  - Use ``\paragraph`` command to highlight the key words 
