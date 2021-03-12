@@ -21,7 +21,7 @@
 - Server Hardware Information
     * [roselab1]
 
-## Access Discovery Clusters
+## Access Northeastern Discovery Clusters
 - Request an account [ITS link](https://service.northeastern.edu/tech?id=tech_service&sys_id=76f49ccbdbc3b700a37cd206ca961961)
 
 - ssh your_username@login.discovery.neu.edu
