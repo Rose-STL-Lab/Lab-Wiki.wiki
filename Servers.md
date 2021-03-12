@@ -1,5 +1,5 @@
 ## Access SDSC 
-- Create an account with XSEDE (https://portal.xsede.org/user-guides)
+- Create an account with [XSEDE](https://portal.xsede.org/user-guides)
 - Specify roseyu as your faculty sponsor
 - Use Bridge2/PSC for computation 
 
