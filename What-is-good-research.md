@@ -1,12 +1,10 @@
 This page is a collection of answers from the internal discussion, largely based on group members' own experience.
 
-- **Simplicity**: good research often presents itself as a very simple idea, yet powerful and novel. Its simplicity also allows others to build on top of it and catalyze many follow-up works. 
-- **Impact **: influential with social impact, have great impact, connect existing fields together, quantum AI
-[Eliza] theoretical/practical improvement, not only the app in the , experiment sections
-[Leo] main issue, has a theme, logic, solve the right problem 
-[Manish] try to connect areas from different fields, open new questions, simple solutions 
-[Ray] well-motivated, can be application many tasks,    complete the research, to confirm the hypothesis, reading 
-[Sophia] should be significant, contributing to a big cause, things that works, complexity is a respectable aspect
-[Wei] identify more important problems, doing system ml, discover the problem, systematically
-[Zihao] choosing a research problem, keep in control, not too computational complexity, won’t be beat industry, find your own direction, contributing insights
-[Fan] impactfulness of the research, either a new idea, thought-provoking, practicality, make current methods accessible to general public,translate to industry well, strength and weakness. The assumptions 
+- **Simplicity**: good research often presents itself as a very simple idea, yet powerful and novel. Its simplicity also allows others to build on top of it and catalyzes many follow-up studies. 
+- **Impact**: good research often has a broad technical/social impact. It is influential not only in one field but in many fields. It draws interesting connections among seemly distinct areas and stimulates inter-disciplinary discussions. 
+- **Balanced**: good research balances the improvement both in theory and practice. It derives theoretical frameworks to give guidelines/insights. It also provides detailed experimentation to support the theory.
+- **Significance**: good research solves the right problem, contributes to a big cause. The problem is fundamental to the advances of an area or a community.
+- **Novelty**: good research ask different questions, opens up new investigations, and formulates novel ideas
+- **Motivation**: good research is well-motivated, clearly reasoned, and sufficiently supported. It poses a scientific hypothesis and provides strong theoretical and practice evidence to justify the hypothesis. 
+- **Strategy**: good research strategically chooses the direction. It seeks nimble research problems that would generate insights, instead of competing with larger organizations on computational resources and expensive infrastructures. 
+- **Accessibility**: good research enables open access for the general audience. It clearly states the assumptions and conditions where it is applicable. It also warns of the weakness and potential risks to practitioners. 
