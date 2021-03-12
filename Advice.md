@@ -18,3 +18,10 @@ Mathematical writing
 Paper rebuttal
 - [Responding to Peer Review](http://matt.might.net/articles/peer-review-rebuttals/)
 - [How We Write Rebuttals](https://medium.com/@deviparikh/how-we-write-rebuttals-dc84742fece1)
+
+Paper writing
+- [Figure visualization]()
+
+Presentation
+- [Design for an Audience](http://style.org/ku/)
+- [Geographic Visualization](https://www.wolfram.com/language/12/geographic-visualization/)
