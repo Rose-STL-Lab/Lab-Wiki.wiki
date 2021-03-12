@@ -8,6 +8,7 @@ Advice for early-career Ph.D. in CS
 - [How to Have a Bad Career
 in Research/Academia](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.pdf)
 - [Graduate Study in the Computer and Mathematical Sciences](http://www.cs.umd.edu/~oleary/gradstudy/gradstudy.html)
+- [What is good research]
 
 Mathematical writing
 - [Mathematical Writing](http://jmlr.csail.mit.edu/reviewing-papers/knuth_mathematical_writing.pdf)
@@ -15,12 +16,10 @@ Mathematical writing
 - [How to Write Mathematics](http://www.cs.xu.edu/math/math391/Spring2009/Halmos1.pdf)
 - [Google Technical Writing Class](https://developers.google.com/tech-writing/)
 
-Paper rebuttal
+Machine Learning paper writing
+- [Paper submission checklist]
 - [Responding to Peer Review](http://matt.might.net/articles/peer-review-rebuttals/)
 - [How We Write Rebuttals](https://medium.com/@deviparikh/how-we-write-rebuttals-dc84742fece1)
-
-Paper writing
-- [Figure visualization]()
 
 Presentation
 - [Design for an Audience](http://style.org/ku/)
