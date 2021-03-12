@@ -25,11 +25,19 @@ This is a quick checklist in terms of content, writing, and formatting before su
   - Discuss the state of the art (What has been done prior to your work)
   - Specify the fundamental challenges (Why prior work still does not solve the problem)
   - Summarize your solution (How does your solution address the challenges)
-- **Methodology Writing**
+- **Methodology**
   - Define the problem rigorously
   - Specify what is the input and output
   - Include a figure to explain the high-level idea  
   - Explain the high-level idea and zoom-in in on each component
+- **Theory**
+  - Arrange theoretical results into Theorem, Lemma and Corollary 
+  - Provide an informal summary of the theorem before the actual math
+  - Sketch high-level ideas of the proof
+- **Experiment**
+  - Specify the dataset details and experiment setup
+  - List all the baselines with references
+  - Include detailed tables and figures for results
 ## Formatting
 - **Length**
   - Put only one main idea per paragraph
@@ -37,11 +45,15 @@ This is a quick checklist in terms of content, writing, and formatting before su
   - Aim for 3-5 sentences per paragraph
   - Use ``\paragraph`` command to highlight the key words 
 - **Text**
+  - Use simple sentences with fewer compounds/clauses. 
   - Remove orphans (a lone word/few words at the last line of a paragraph)
-  - 
+- **Tables**
+  - use ``booktabs`` packages to format the table 
+  - boldface the numbers with the best performance 
 - **Figures**
-  - Make sure they are self-explanatory (readers can understand the figure without referring to the text)
+  - Include legend, axis labels and units
   - Add a detailed explanation to the caption 
+  - Make sure they are self-explanatory (readers can understand the figure without referring to the text)
   - Use the consistent color palette and different line style (readers can understand the figure when printing out in black/white)
   - Enlarge the label/legend font size to be similar to the text size 
 
