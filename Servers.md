@@ -1,15 +1,25 @@
-## Access roselab Clusters
+## Access SDSC 
+- Create an account with XSEDE (https://portal.xsede.org/user-guides)
+- Specify roseyu as your faculty sponsor
+- Use Bridge2/PSC for computation 
+
+## Access UCSD Nautilus Clusters
+- Create an account with [Nautilus](https://nautilus.optiputer.net/)
+- Use your AD account if you are currently a UCSD student
+- Specify roseyu as your faculty sponsor
+- Join DeepForecast namespace 
+
+## Cloud Computing Resources 
+
+- [Google Cloud Platform](https://cloud.google.com/)
+
+- [Amazon Web Service](https://awsconsole.ucsd.edu)
+
+## Access Northeastern roselab Clusters
 - Request an account from lab IT admin
 - ssh your_username@roselab[1-6].ccs.neu.edu 
 - Server Hardware Information
     * [roselab1]
-
-## Access Nautilus Clusters
-- Create an account with [Nautilus](https://nautilus.optiputer.net/)
-- Use your AD account if you are currently a UCSD student
-- Use roseyu as your faculty sponsor name
-- Join DeepForecast namespace 
-
 
 ## Access Discovery Clusters
 - Request an account [ITS link](https://service.northeastern.edu/tech?id=tech_service&sys_id=76f49ccbdbc3b700a37cd206ca961961)
@@ -18,11 +28,6 @@
 
 - [User Guide](https://cpb-us-w2.wpmucdn.com/express.northeastern.edu/dist/1/43/files/2019/08/GettingStartedGuide-1.pdf)
 
- ## Cloud Computing Resources 
-
-- [Google Cloud Platform](https://cloud.google.com/)
-
-- [Amazon Web Service]()
 
  ## Setup environment
 - Installing CUDA on lab servers [[documentation|install_cuda]]  
