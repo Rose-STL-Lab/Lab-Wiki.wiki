@@ -11,7 +11,7 @@ This is a quick checklist in terms of content, writing, and formatting before su
 - **Citations**
   - Search [Google Scholar](https://scholar.google.com/) with *keywords* and *cited by* to find related papers
   - Include papers from your (potential) reviewers
-  - Highlight the connection between your work and the citation. 
+  - Highlight the connection between your work and the citation
   - Specify how your work is different/novel from the citation
 - **Math**
   - Define all the mathematical symbols
@@ -36,3 +36,13 @@ This is a quick checklist in terms of content, writing, and formatting before su
   - Summarize the main idea in the beginning sentence of the paragraph 
   - Aim for 3-5 sentences per paragraph
   - Use ``\paragraph`` command to highlight the key words 
+- **Text**
+  - Remove orphans (a lone word/few words at the last line of a paragraph)
+  - 
+- **Figures**
+  - Make sure they are self-explanatory (readers can understand the figure without referring to the text)
+  - Add a detailed explanation to the caption 
+  - Use the consistent color palette and different line style (readers can understand the figure when printing out in black/white)
+  - Enlarge the label/legend font size to be similar to the text size 
+
+
