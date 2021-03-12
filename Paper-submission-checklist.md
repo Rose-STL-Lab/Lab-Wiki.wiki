@@ -12,10 +12,22 @@ This is a quick checklist in terms of content, writing, and formatting before su
   - Search [Google Scholar](https://scholar.google.com/) with *keywords* and *cited by* to find related papers
   - Include papers from your (potential) reviewers
   - Highlight the connection between your work and the citation. 
-  - Specify how your work is different/novel from existing work
+  - Specify how your work is different/novel from the citation
+- **Math**
+  - Define all the mathematical symbols
+  - Specify the dimensions of the variables (scalar, vector, matrix or tensor)
+  - Check the correctness of the proofs
+  - Simplify notations and avoid introducing unnecessary symbols/equations
 ## Writing
-- 
-
+- **Introduction**
+  - Motivate the problem (Why)
+  - Explain the problem (What)
+  - Specify the fundamental challenges 
+  - Summarize your solution (How)
+- **Methodology Writing**
+  - Define the problem rigorously
+  - Specify what is the input and output
+  - Include a figure to explain the high-level idea  
 ## Formatting
 - **Length**
   - Put only one main idea per paragraph
