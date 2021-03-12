@@ -2,17 +2,16 @@ This is a quick checklist in terms of content, writing, and formatting before su
 
 ## Content
 - **Sections** 
-  - Include all sections: Title, Abstract, Introduction, Related work, Methodology, Theory, Experiments, Conclusion
+  - Include all sections: Title, Abstract, Introduction, Related work, Methodology, Theory, Experiments, Conclusion/Discussion
   - Use the right portion: Introduction/Related work (~20%), Methodology (~20%), Theory (~25%), Experiments (~25%), Conclusion (~5%)
 - **Summary** 
-  - Summarize the main contributions in the introduction
-  - Touch upon (1) research area, (2) techniques, (3) theory, and (4)applications
+  - Summarize the main contributions in the introduction with ``\itemize`` 
+  - Touch upon contribution to (1) research area, (2) techniques, (3) theory, and (4)applications
   - Use numbers to highlight the significance of the contributions
 - **Citations**
   - Search [Google Scholar](https://scholar.google.com/) with *keywords* and *cited by* to find related papers
   - Include papers from your (potential) reviewers
-  - Highlight the connection between your work and the citation
-  - Specify how your work is different/novel from the citation
+  - Reduce self-citation
 - **Math**
   - Define all the mathematical symbols
   - Specify the dimensions of the variables (scalar, vector, matrix or tensor)
@@ -22,9 +21,13 @@ This is a quick checklist in terms of content, writing, and formatting before su
 - **Introduction**
   - Motivate the problem (Why is your research important)
   - Explain the problem (What is your research problem)
-  - Discuss the state of the art (What has been done prior to your work)
+  - Discuss the state of the art with citations (What has been done prior to your work)
   - Specify the fundamental challenges (Why prior work still does not solve the problem)
   - Summarize your solution (How does your solution address the challenges)
+- **Related Work**
+  - Group the related work by topics 
+  - Highlight the connection between your work and the citation
+  - Specify how your work is different/novel from the citation
 - **Methodology**
   - Define the problem rigorously
   - Specify what is the input and output
