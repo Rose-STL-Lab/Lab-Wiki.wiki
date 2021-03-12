@@ -25,7 +25,7 @@ This is a quick checklist in terms of content, writing, and formatting before su
   - Specify the fundamental challenges (Why prior work still does not solve the problem)
   - Summarize your solution (How does your solution address the challenges)
 - **Related Work**
-  - Group the related work by topics 
+  - Group the related work by topics with ``\paragraph``
   - Highlight the connection between your work and the citation
   - Specify how your work is different/novel from the citation
 - **Methodology**
