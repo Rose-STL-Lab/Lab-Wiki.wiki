@@ -17,7 +17,7 @@ Mathematical writing
 - [Google Technical Writing Class](https://developers.google.com/tech-writing/)
 
 Machine Learning paper writing
-- [Paper submission checklist]
+- [Paper submission checklist](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Paper-submission-checklist)
 - [Responding to Peer Review](http://matt.might.net/articles/peer-review-rebuttals/)
 - [How We Write Rebuttals](https://medium.com/@deviparikh/how-we-write-rebuttals-dc84742fece1)
 
