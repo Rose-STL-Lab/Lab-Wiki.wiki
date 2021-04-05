@@ -1,5 +1,5 @@
 Advice for Ph.D. Applicants
-- [Computer Science Ph.D.] (http://mycsphd.org/)
+- [Computer Science Ph.D.](http://mycsphd.org/)
 - [Career Review: Machine Learning Ph.D.](https://80000hours.org/career-reviews/machine-learning-phd/)
 - [Ph.D. Applications FAQ](https://docs.google.com/document/d/1lT-bsIP0GKfh8l5sQnM2hCzzR9prt-QLx16rimUOdIM/edit)
 
