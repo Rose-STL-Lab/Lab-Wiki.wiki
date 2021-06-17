@@ -25,3 +25,4 @@ Machine Learning paper writing
 Presentation
 - [Design for an Audience](http://style.org/ku/)
 - [Geographic Visualization](https://www.wolfram.com/language/12/geographic-visualization/)
+- [Presentation Template](https://docs.google.com/presentation/d/1pZeoVm_3KUMrhhFEIAuULUaLhTH4w83lvn7s_Hvwizw/edit#slide=id.p)
