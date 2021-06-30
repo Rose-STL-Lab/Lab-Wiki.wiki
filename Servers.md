@@ -8,7 +8,7 @@
 - Use your AD account if you are currently a UCSD student
 - Specify roseyu as your faculty sponsor
 - Contact Rose for namespace
-- More [tips]() about using Nautilus 
+- More [tips](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Nautilus-User-Guide) about using Nautilus 
 
 ## Cloud Computing Resources 
 
