@@ -7,7 +7,8 @@
 - Create an account with [Nautilus](https://nautilus.optiputer.net/)
 - Use your AD account if you are currently a UCSD student
 - Specify roseyu as your faculty sponsor
-- Join DeepForecast namespace 
+- Contact Rose for namespace
+- More [tips]() about using Nautilus 
 
 ## Cloud Computing Resources 
 
