@@ -1,6 +1,8 @@
-Nautilus Tutorial 
+## Nautilus Tutorial 
+* [Quick start](https://ucsd-prp.gitlab.io/userdocs/start/quickstart/)
+* [GPU pods](https://pacificresearchplatform.org/userdocs/running/gpu-pods/)
 
-Nautilus Learning Curve Notes:
+## Nautilus Learning Curve Notes:
 * Pods running with Jupiter notebook are destroyed in 6 hrs
 * Data and code dependencies can be saved in a docker image
 * Batch jobs are recommended for running longer jobs without babysitting
