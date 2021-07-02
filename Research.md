@@ -1,5 +1,6 @@
 ## Deep Learning
- [[Tricks|deep_learning]] and tips  for training deep neural networks 
+- [[Tricks|deep_learning]] and tips  for training deep neural networks 
+- 
 
 ## Optimization 
 Tutorial 
