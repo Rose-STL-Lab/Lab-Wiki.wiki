@@ -1,6 +1,6 @@
 ## Deep Learning
 - [[Tricks|deep_learning]] and tips  for training deep neural networks 
-- [Physics-Guided Deep Learning for Dynamical Systems]()
+- [Physics-Guided Deep Learning for Dynamical Systems](https://arxiv.org/abs/2107.01272.pdf)
 
 ## Optimization 
 Tutorial 
