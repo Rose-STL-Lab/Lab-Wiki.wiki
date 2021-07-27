@@ -1,0 +1,79 @@
+# How to nautilus
+​
+A quick (and probably not optimal) way to get started on nautilus. 
+​
+
+[Overall quick start documentation](https://pacificresearchplatform.org/userdocs/start/toc-start/)
+
+​
+[Very responsive IT support](https://element.nrp-nautilus.io/#/room/#general:matrix.nrp-nautilus.io)
+​
+​
+## Pods and Jupyter Pods
+If you have never used kubernetics and nautilus before, the [ml pod tutorial](https://pacificresearchplatform.org/userdocs/running/jupyter/) is a good way to start. Following through is a good way to learn basic commands and debugging techniques.
+​
+
+Pods exist for 6 hours only, and will automatically shut down afterwards (you can't retrieve data from terminated pods). They are good for quick tasks and proof-of-concept runs. 
+​
+## Jobs
+​
+Jobs are useful for heavier tasks. 
+
+
+[This](https://pacificresearchplatform.org/userdocs/running/jobs/) tutorial guides you through running a batch job with code in a gitlab repo. Unlike github there isn't a size limit, so you could even dump your dataset in the gitlab repo if the dataset is small, to save you some trouble.   
+​
+I usually use this image:
+​
+
+`gitlab-registry.nautilus.optiputer.net/prp/jupyter-stack/tensorflow`
+​
+
+and install packages either via `conda` or a `pip install -r requirements.txt`.
+​
+​
+### Debugging tips 
+​
+If your job/pod fails (or can't be created) it might be stuck in different places. Here are some debugging commands that I find useful. 
+​
+```
+kubectl describe jobs/<JOB NAME>    # job creation errors
+kubectl describe pods <POD NAME>    # pod creation errors
+kubectl logs --tail=20 <POD NAME>   # last x lines of the pod's stdout, pod-level failures
+```
+​
+​
+if the cluster is complaining about access when you download or install things, adding these lines to the `spec` section in your yaml file might help.
+​
+```
+securityContext:
+        runAsUser: 1000
+        runAsGroup: 1000
+        fsGroup: 1000
+```
+​
+remember to [monitor](https://pacificresearchplatform.org/userdocs/running/monitoring/) your resource usage. If your resource utilization is too low (1) there might be some problem with your code and (2) you won't be able to create new pods/jobs for a little while. 
+​
+## Persistent storage
+[Posix](https://pacificresearchplatform.org/userdocs/storage/ceph-posix/) is the easiest way to have persistent storage in nautilus. Having a `ReadWriteMany` volume is handy for saving data, code, and logs. 
+​
+My `pvc.yaml` looks like this:
+​
+```
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: <NAME>
+spec:
+  storageClassName: rook-cephfs 
+  accessModes:
+  - ReadWriteMany
+  resources:
+    requests:
+      storage: 40Gi
+```
+​
+And then you can open a pod (like in the documentation page) to move stuff in, and attach it to your job/pods. I found copying, moving, or deleting files in the volume to be quite slow, so I'd say do your processing before moving them into the volume. 
+
+
+
+07/27/2021 sophiasun@eng.ucsd.edu 
