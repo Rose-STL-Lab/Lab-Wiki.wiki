@@ -10,7 +10,7 @@ A quick (and probably not optimal) way to get started on nautilus.
 ​
 ​
 ## Pods and Jupyter Pods
-If you have never used kubernetics and nautilus before, the [ml pod tutorial](https://pacificresearchplatform.org/userdocs/running/jupyter/) is a good way to start. Following through is a good way to learn basic commands and debugging techniques.
+If you have never used kubernetes and nautilus before, the [ml pod tutorial](https://pacificresearchplatform.org/userdocs/running/jupyter/) is a good way to start. Following through is a good way to learn basic commands and debugging techniques.
 ​
 
 Pods exist for 6 hours only, and will automatically shut down afterwards (you can't retrieve data from terminated pods). They are good for quick tasks and proof-of-concept runs. 
