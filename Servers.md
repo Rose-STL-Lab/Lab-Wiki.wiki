@@ -2,6 +2,7 @@
 - Create an account with [XSEDE](https://portal.xsede.org/user-guides)
 - Specify roseyu as your faculty sponsor
 - Use Bridge2/PSC for computation 
+- Contact Rose to approve your username 
 
 ## Access UCSD Nautilus Clusters
 - Create an account with [Nautilus](https://nautilus.optiputer.net/)
