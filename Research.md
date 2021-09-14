@@ -16,3 +16,5 @@ Tutorial
 - [Tucker and Tensor Train](http://www.dm.unibo.it/~simoncin/CIME/vanloan3.pdf)
 
 ## Spatiotemporal Modeling
+Tutorial
+- [Physics-Guided Learning for Large-Scale Spatiotemporal Data](https://drive.google.com/file/d/1DH8U3CjEW1gPG3QNER2MLLw0aUjH1Ziz/view)
