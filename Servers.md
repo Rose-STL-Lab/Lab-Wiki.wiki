@@ -18,7 +18,8 @@
 - [Amazon Web Service](https://awsconsole.ucsd.edu)
 
 ## Access Northeastern roselab Clusters
-- Request an account from lab IT admin
+- Apply for a [sponsored account](https://my.ccs.neu.edu/account/apply)
+- Select Sponsored Account(Visiting Researcher, Guest) from the drop down menu.
 - ssh your_username@roselab[1-6].ccs.neu.edu 
 - Server Hardware Information
     * [roselab1]
