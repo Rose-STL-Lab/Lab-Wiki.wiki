@@ -1,5 +1,6 @@
-Admin: Irina Hallios
-Admin Email: roseyu-admin@eng.ucsd.edu
+Lab Admin: Irina Hallios
+
+Admin Email: ihallios@eng.ucsd.edu,  roseyu-admin@eng.ucsd.edu
 
 
 ##  Laptop Purchasing 
