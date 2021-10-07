@@ -10,7 +10,7 @@
 - Specify roseyu as your faculty sponsor
 - Contact Rose for namespace
 - More [tips](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Nautilus-User-Guide) about using Nautilus 
-
+- Image with useful development packages (e.g. PyTorch, Tensorflow, Numpy, etc): `image: gitlab-registry.nrp-nautilus.io/r2zheng/torch-tf`
 ## Cloud Computing Resources 
 
 - [Google Cloud Platform](https://cloud.google.com/)
