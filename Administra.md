@@ -10,3 +10,13 @@ Admin Email: ihallios@eng.ucsd.edu,  roseyu-admin@eng.ucsd.edu
 ## Conference Registration
 - Send the registration page to admin
 - Admin will pay for the registration or you can request reimbursement afterward
+
+## Recommendation Letter
+- Email Rose to get approval 
+- pls write a few paragraphs for your project in my lab. The paragraph should be in the third person pronouns. Describe in detail
+- > What and how long was your involvement with my lab
+- > What were your contributions
+- > How significant were your contributions
+- > What is the outcome of your research
+- Use roseyu-admin@eng.ucsd.edu for your applications.
+
