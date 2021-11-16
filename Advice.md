@@ -9,7 +9,12 @@ Advice for early-career Ph.D. in CS
 - [How to Have a Bad Career
 in Research/Academia](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.pdf)
 - [Graduate Study in the Computer and Mathematical Sciences](http://www.cs.umd.edu/~oleary/gradstudy/gradstudy.html)
-- [What is good research](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/What-is-good-research)
+
+Research taste
+- [You and Your Research](http://www.cs.virginia.edu/~robins/YouAndYourResearch.html)
+- [Demystifying Good Research](https://bigaidream.gitbooks.io/tech-blog/content/2014/de-mystifying-good-research.html)
+- [Group Discussion: What is good research](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/What-is-good-research)
+
 
 Mathematical writing
 - [Mathematical Writing](http://jmlr.csail.mit.edu/reviewing-papers/knuth_mathematical_writing.pdf)
