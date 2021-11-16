@@ -4,8 +4,8 @@ Advice for Ph.D. Applicants
 - [Ph.D. Applications FAQ](https://docs.google.com/document/d/1lT-bsIP0GKfh8l5sQnM2hCzzR9prt-QLx16rimUOdIM/edit)
 
 Advice for early-career Ph.D. in CS
-- [Advice for early-stage Ph.D. students
-](http://www.pgbovine.net/early-stage-PhD-advice.htm)
+- [3 qualities of successful Ph.D. students
+](https://matt.might.net/articles/successful-phd-students/)
 - [How to Have a Bad Career
 in Research/Academia](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.pdf)
 - [Graduate Study in the Computer and Mathematical Sciences](http://www.cs.umd.edu/~oleary/gradstudy/gradstudy.html)
