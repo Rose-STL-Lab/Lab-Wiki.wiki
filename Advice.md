@@ -10,6 +10,9 @@ Advice for early-career Ph.D. in CS
 in Research/Academia](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.pdf)
 - [Graduate Study in the Computer and Mathematical Sciences](http://www.cs.umd.edu/~oleary/gradstudy/gradstudy.html)
 
+Advice for graduating Ph.D. in CS
+- [Tips for Computer Science Faculty Application](https://yisongyue.medium.com/checklist-of-tips-for-computer-science-faculty-applications-9fd2480649cc)
+
 Research taste
 - [You and Your Research](http://www.cs.virginia.edu/~robins/YouAndYourResearch.html)
 - [Demystifying Good Research](https://bigaidream.gitbooks.io/tech-blog/content/2014/de-mystifying-good-research.html)
