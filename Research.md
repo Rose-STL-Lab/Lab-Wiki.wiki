@@ -21,3 +21,4 @@ Tutorial
 
 ## Presentation 
 - [Poster Template](https://www.overleaf.com/2975248322tfbnjrthccwt)
+- [Presentation Template](https://docs.google.com/presentation/d/1pZeoVm_3KUMrhhFEIAuULUaLhTH4w83lvn7s_Hvwizw/edit#slide=id.p)
