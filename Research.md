@@ -1,3 +1,8 @@
+## Research taste
+- [You and Your Research](http://www.cs.virginia.edu/~robins/YouAndYourResearch.html)
+- [Demystifying Good Research](https://bigaidream.gitbooks.io/tech-blog/content/2014/de-mystifying-good-research.html)
+- [Group Discussion: What is good research](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/What-is-good-research)
+
 ## Deep Learning
 - [[Tricks|deep_learning]] and tips  for training deep neural networks 
 - [Physics-Guided Deep Learning for Dynamical Systems](https://arxiv.org/abs/2107.01272.pdf)
