@@ -24,7 +24,7 @@ in Research/Academia](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.
 - [Responding to Peer Review](http://matt.might.net/articles/peer-review-rebuttals/)
 - [How We Write Rebuttals](https://medium.com/@deviparikh/how-we-write-rebuttals-dc84742fece1)
 
-## Presentation
+## Advice for Presentation
 - [Speaker Training](https://drive.google.com/drive/folders/1pCzjGfyQ6lQZ2p9DK8ECbIwQe6TLH7IC?usp=sharing)
 - [Design for an Audience](http://style.org/ku/)
 - [Geographic Visualization](https://www.wolfram.com/language/12/geographic-visualization/)
