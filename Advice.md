@@ -1,36 +1,36 @@
-Advice for Ph.D. Applicants
+## Advice for Ph.D. Applicants
 - [Computer Science Ph.D.](http://mycsphd.org/)
 - [Career Review: Machine Learning Ph.D.](https://80000hours.org/career-reviews/machine-learning-phd/)
 - [Ph.D. Applications FAQ](https://docs.google.com/document/d/1lT-bsIP0GKfh8l5sQnM2hCzzR9prt-QLx16rimUOdIM/edit)
 
-Advice for early-career Ph.D. in CS
+## Advice for early-career Ph.D. in CS
 - [3 qualities of successful Ph.D. students
 ](https://matt.might.net/articles/successful-phd-students/)
 - [How to Have a Bad Career
 in Research/Academia](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.pdf)
 - [Graduate Study in the Computer and Mathematical Sciences](http://www.cs.umd.edu/~oleary/gradstudy/gradstudy.html)
 
-Advice for graduating Ph.D. in CS
+## Advice for graduating Ph.D. in CS
 - [Tips for Computer Science Faculty Application](https://yisongyue.medium.com/checklist-of-tips-for-computer-science-faculty-applications-9fd2480649cc)
 
-Research taste
+## Research taste
 - [You and Your Research](http://www.cs.virginia.edu/~robins/YouAndYourResearch.html)
 - [Demystifying Good Research](https://bigaidream.gitbooks.io/tech-blog/content/2014/de-mystifying-good-research.html)
 - [Group Discussion: What is good research](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/What-is-good-research)
 
 
-Mathematical writing
+## Mathematical writing
 - [Mathematical Writing](http://jmlr.csail.mit.edu/reviewing-papers/knuth_mathematical_writing.pdf)
 - [A Primer of Mathematical Writing](https://arxiv.org/pdf/1612.04888.pdf)
 - [How to Write Mathematics](http://www.cs.xu.edu/math/math391/Spring2009/Halmos1.pdf)
 - [Google Technical Writing Class](https://developers.google.com/tech-writing/)
 
-Machine Learning paper writing
+## Machine Learning paper writing
 - [Paper submission checklist](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Paper-submission-checklist)
 - [Responding to Peer Review](http://matt.might.net/articles/peer-review-rebuttals/)
 - [How We Write Rebuttals](https://medium.com/@deviparikh/how-we-write-rebuttals-dc84742fece1)
 
-Presentation
+## Presentation
 - [Speaker Training](https://drive.google.com/drive/folders/1pCzjGfyQ6lQZ2p9DK8ECbIwQe6TLH7IC?usp=sharing)
 - [Design for an Audience](http://style.org/ku/)
 - [Geographic Visualization](https://www.wolfram.com/language/12/geographic-visualization/)
