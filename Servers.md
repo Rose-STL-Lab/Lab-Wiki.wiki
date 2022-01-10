@@ -1,3 +1,7 @@
+## Access UCSD CSE server
+- Create an account with [north/south/west/east].ucsd.edu
+- Contact CSE-Help for account details
+
 ## Access SDSC 
 - Create an account with [XSEDE](https://portal.xsede.org/user-guides)
 - Specify roseyu as your faculty sponsor
