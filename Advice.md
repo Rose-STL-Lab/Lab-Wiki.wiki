@@ -13,12 +13,6 @@ in Research/Academia](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.
 ## Advice for graduating Ph.D. in CS
 - [Tips for Computer Science Faculty Application](https://yisongyue.medium.com/checklist-of-tips-for-computer-science-faculty-applications-9fd2480649cc)
 
-## Research taste
-- [You and Your Research](http://www.cs.virginia.edu/~robins/YouAndYourResearch.html)
-- [Demystifying Good Research](https://bigaidream.gitbooks.io/tech-blog/content/2014/de-mystifying-good-research.html)
-- [Group Discussion: What is good research](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/What-is-good-research)
-
-
 ## Mathematical writing
 - [Mathematical Writing](http://jmlr.csail.mit.edu/reviewing-papers/knuth_mathematical_writing.pdf)
 - [A Primer of Mathematical Writing](https://arxiv.org/pdf/1612.04888.pdf)
