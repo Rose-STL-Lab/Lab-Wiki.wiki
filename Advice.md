@@ -29,3 +29,5 @@ in Research/Academia](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.
 - [Design for an Audience](http://style.org/ku/)
 - [Geographic Visualization](https://www.wolfram.com/language/12/geographic-visualization/)
 - [How to Speak by Patrick Winston](https://www.youtube.com/watch?v=Unzc731iCUY&ab_channel=MITOpenCourseWare)
+- [Poster Template](https://www.overleaf.com/2975248322tfbnjrthccwt)
+- [Presentation Template](https://docs.google.com/presentation/d/1pZeoVm_3KUMrhhFEIAuULUaLhTH4w83lvn7s_Hvwizw/edit#slide=id.p)
