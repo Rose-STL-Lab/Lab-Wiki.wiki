@@ -23,6 +23,7 @@ in Research/Academia](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.
 - [Paper submission checklist](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Paper-submission-checklist)
 - [Responding to Peer Review](http://matt.might.net/articles/peer-review-rebuttals/)
 - [How We Write Rebuttals](https://medium.com/@deviparikh/how-we-write-rebuttals-dc84742fece1)
+- [Paper figure visualization code](https://colab.research.google.com/drive/1ZmIhLVfxbj6ATIBg97RBJhFNs-6QWrik#scrollTo=G9OXgSZTPBoQ)
 
 ## Advice for Presentation
 - [Speaker Training](https://drive.google.com/drive/folders/1pCzjGfyQ6lQZ2p9DK8ECbIwQe6TLH7IC?usp=sharing)
