@@ -1,7 +1,7 @@
 ## Nautilus Tutorial 
 * [Quick start](https://ucsd-prp.gitlab.io/userdocs/start/quickstart/)
-* [GPU pods](https://pacificresearchplatform.org/userdocs/running/gpu-pods/)
-* [ML/Jupyter pod tutorial](https://pacificresearchplatform.org/userdocs/running/jupyter/) 
+* [GPU pods](https://ucsd-prp.gitlab.io/userdocs/running/gpu-pods/)
+* [ML/Jupyter pod tutorial](https://ucsd-prp.gitlab.io/userdocs/development/jupyterhub/) 
 
 ## Nautilus Learning Curve Notes:
 * [Getting started notes](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/how-to-nautilus)
