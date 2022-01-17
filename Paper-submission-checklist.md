@@ -59,5 +59,10 @@ This is a quick checklist in terms of content, writing, and formatting before su
   - Make sure they are self-explanatory (readers can understand the figure without referring to the text)
   - Use the consistent color palette and different line style (readers can understand the figure when printing out in black/white)
   - Enlarge the label/legend font size to be similar to the text size 
+- **References**
+  - Use Google scholar citation export for bib file
+  - Use \label with \ref for cross-reference of figures/tables
+  - Use \label with \eqref for cross-reference of equations 
+
 
 
