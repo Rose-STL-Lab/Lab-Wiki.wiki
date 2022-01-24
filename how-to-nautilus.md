@@ -3,7 +3,7 @@
 A quick (and probably not optimal) way to get started on nautilus. 
 ​
 
-[Overall quick start documentation](https://pacificresearchplatform.org/userdocs/start/toc-start/)
+[Overall quick start documentation](https://ucsd-prp.gitlab.io/userdocs/start/quickstart/)
 
 ​
 [Very responsive IT support](https://element.nrp-nautilus.io/#/room/#general:matrix.nrp-nautilus.io)
