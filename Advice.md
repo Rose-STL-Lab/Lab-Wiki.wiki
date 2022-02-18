@@ -1,3 +1,6 @@
+## Lab Policy 
+
+
 ## Advice for Ph.D. Applicants
 - [Computer Science Ph.D.](http://mycsphd.org/)
 - [Career Review: Machine Learning Ph.D.](https://80000hours.org/career-reviews/machine-learning-phd/)
