@@ -2,7 +2,7 @@
 - [Lab Policy]()
 - [PI Responsibilities]
 - [Postdocs Responsibilities]
-- [Ph.D. Students Responsibilities]
+- [Graduate Students Responsibilities](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Graduate-Student-Responsibilities)
 
 
 ## Advice for Ph.D. Applicants
