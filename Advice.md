@@ -1,5 +1,5 @@
 ## Lab Manifesto 
-- [Lab Policy]()
+- [Lab Policy](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Lab-Policy)
 - [PI Responsibilities](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/PI-Responsibilities)
 - [Postdocs Responsibilities](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Postdoc-Responsibilities)
 - [Graduate Students Responsibilities](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Graduate-Student-Responsibilities)
