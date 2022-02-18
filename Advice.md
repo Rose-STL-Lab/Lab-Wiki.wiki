@@ -1,4 +1,8 @@
-## Lab Policy 
+## Lab Manifesto 
+- [Lab Policy]()
+- [PI Responsibilities]
+- [Postdocs Responsibilities]
+- [Ph.D. Students Responsibilities]
 
 
 ## Advice for Ph.D. Applicants
