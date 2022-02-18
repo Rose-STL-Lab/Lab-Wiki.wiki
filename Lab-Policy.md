@@ -8,15 +8,22 @@
 
 * **Take care of yourself**: your physical and mental health is paramount.
 
+
 ## Communication
 
 Our group uses several channels of communication. You are expected to participate in all of them.
 
-* **Slack** is our preferred mode of communication within the group. It’s a way to discuss things more interactively and informally than email.
+* **Slack** is our preferred mode of communication within the group. It’s a way to discuss things more interactively and informally than email. Prompt response on Slack is expected during work hours.
 
 * **Email** is an unavoidable part of the modern world. All important official correspondence will happen through email. Check it regularly.
 
 * **Github** is where we store and discuss all things software-related. Everyone should have a github account.
+
+## Travel/Vacation
+
+By university policy, students and postdocs have 4 weeks of vacation per year.
+
+Travel dates for vacation and non-vacation remote work must be approved by Rose. These requests should be made via email at least one month before any planned travel.
 
 ## Individual Meeting
 
