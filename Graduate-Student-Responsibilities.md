@@ -1,19 +1,17 @@
 Grad students have a complex range of responsibilities to manage. Learning to deal with it all is part of the journey of graduate school.
 
-* **Stay in Good Standing**: it is YOUR responsibility to understand all of the formal requirements of the graduate school and the department, and to stay ahead of all deadlines regarding registration, paperwork, qualifying exams, committee meetings, etc. The DEES Guide to the PhD Program is an essential reference in this regard.
+* **Stay in Good Standing**: it is YOUR responsibility to understand all of the formal requirements of the graduate school and the department, and to stay ahead of all deadlines regarding registration, paperwork, qualifying exams, committee meetings, etc. 
 
-* **Be Professional and Organized**: Develop a system that works for your for managing your responsibilities, coursework, and research. This is one of the biggest challenges of graduate school. Unfortunately there is no formula that works for everyone.
+* **Be Professional and Organized**: Develop a system that works for you for managing your responsibilities, coursework, and research. This is one of the biggest challenges of graduate school. Unfortunately, there is no formula that works for everyone.
 
 * **Stay on Top of your Coursework**: The beginning of grad school is dominated by classes. You should strive to get as much as possible out of your coursework and connect it to your research wherever possible.
 
-* **Develop Independence**: Your goal is to become an independent scientist. This means you should not hesitate to pursue your own ideas as they arise. Go to as many talks as you can to learn new things! Read (and re-read) papers in your field and outside it. Download that dataset and analyze it! Run that new model! Don’t wait to be told to do things. Take the initiative.
+* **Develop Independence**: Your goal is to become an _independent_ scientist. This means you should not hesitate to pursue your own ideas as they arise. Go to as many talks as you can to learn new things! Read (and re-read) papers in your field and outside it. Download that dataset and analyze it! Run that new model! Don’t wait to be told to do things. Take the initiative.
 
 * **Focus on your Research**: Your research is the most important part of your grad school experience. It should be your main priority, and you should approach it with the seriousness and professionalism you would a full-time job.
 
-* **Develop a Research Plan**: In consultation with your advisor, you should come up with a long-term plan for your research, with clearly defined milestones and goals. Each week, you should have a short term plan for exactly what to work on to move towards those goals.
+* **Develop a Research Plan**: In consultation with your advisor, you should come up with a long-term plan for your research, with clearly defined milestones and goals. Each week, you should have a short-term plan for exactly what to work on to move towards those goals.
 
 * **Produce Reusable Data / Software**: In our group, we believe strongly that research is more than just papers. You are expected to share the outputs of your research (data and software) in a way that makes them reusable by the rest of the group and the rest of the field.
 
-* **Ask Questions**! If something is unclear to you–either a science question or a procedural / administrative issue–it is your responsability to speak up.
-
-Communicate with the Group and attend group meetings. 
+* **Ask Questions**! If something is unclear to you–either a science question or a procedural/administrative issue–it is your responsibility to speak up.
