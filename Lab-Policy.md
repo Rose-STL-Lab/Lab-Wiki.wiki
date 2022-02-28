@@ -1,12 +1,24 @@
+Welcome to the Rose Spatiotemporal Learning (STL) Lab! During your time here, you will be expected to establish yourself as an independent researcher over time. You will learn how to ask research questions, perform experiments independently, interact with your lab peers, and improve your oral and written communication skills. As your research advisor, I will provide the mentorship and training needed to help you develop into an independent scientist. To accomplish this goal, it is important that we establish effective communication and align expectations with each other. I believe in mentoring everyone in a manner that best meets their needs, and I look forward to having open discussions about these expectations and revisiting them as necessary to enable your successful professional development. Please note that this document is not a substitute for university rules and regulations, and that those policies and any legal requirements supersede anything in this document.
+
 ## Code of Conduct
 
-* **Respect others**: abide by the code of conduct.
-
 * **Work hard**: we are all here because we are passionate about science and want to make a big impact on our field. This requires working with a sense of urgency.
+
+* **Conform to scientific integrity**: as researchers, we must ensure objectivity, clarity, and reproducibility when conducting, reporting, and applying the results of scientific activities.
+
+* **Respect others**: science is a community. We must respect individual differences in values, personalities, and work styles. 
 
 * **Communicate with the group**: participate in group events, be present at the office, and be available via communication channels.
 
 * **Take care of yourself**: your physical and mental health is paramount.
+
+## Research 
+
+* **Meet the program requirement**: you will determine the requirements for your individual graduate program and are responsible for ensuring that you are complying with requirements towards a degree. As you progress, I am happy to work with you to select courses and activities that will best prepare you for your next career stage.
+
+* **Become independent**: to become a successful scientist, you eventually need to perform research _independently_. Independence means being able to perform tasks on your own, while keeping in mind that resources are available to you if you get stuck or need new directions.
+
+* **Accept Constructive Criticism**: The feedback from Rose, colleagues, committee members, and course instructors is intended to improve your work. We all must learn from each other and be patient with our experience levels.
 
 
 ## Communication
@@ -23,11 +35,11 @@ Our group uses several channels of communication. You are expected to participat
 
 By university policy, students and postdocs have 4 weeks of vacation per year.
 
-Travel dates for vacation and non-vacation remote work must be approved by Rose. These requests should be made via email at least one month before any planned travel.
+Travel dates for vacation and non-vacation remote work must be approved by Rose. These requests should be made via email at least _one month_ before any planned travel.
 
 ## Individual Meeting
 
-Depending on the group members' preference, you can either meet with Rose on a weekly basis or set up impromptu meetings. You can find Rose's time availability on her [Google calendar](https://calendar.google.com/calendar/u/0?cid=eXVxaS5yb3NlQGdtYWlsLmNvbQ). Check with Rose before hand and send a calendar invite.
+You are expected to communicate your research progress and challenges to Rose regularly. Depending on your preference, you can either meet with Rose on a weekly basis or set up impromptu meetings. You can find Rose's time availability on her [Google calendar](https://calendar.google.com/calendar/u/0?cid=eXVxaS5yb3NlQGdtYWlsLmNvbQ). Check with Rose beforehand and send a calendar invite.
 
 ## Group Meeting
 
