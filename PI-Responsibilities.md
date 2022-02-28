@@ -28,6 +28,6 @@ As the group leader and the PI, Rose has a unique and challenging range of respo
 
 * **Community Service**: The PI is expected to participate in professional organizations (e.g. AGU, AMS) and review papers and proposals on an ongoing basis.
 
-* **Do Personal Research**: On top of the above, believe it or not, the PI still has his own personal research projects which he occasionally attempts to find time to work on.
+* **Do Personal Research**: On top of the above, believe it or not, the PI still has their own personal research projects which they occasionally attempts to find time to work on.
 
 One point of enumerating these responsibilities is to emphasize that the PI has a great many demands on their time, which must be managed carefully.
