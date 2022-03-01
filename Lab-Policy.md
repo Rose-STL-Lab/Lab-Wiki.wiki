@@ -20,10 +20,12 @@ Welcome to Spatiotemporal Learning (STL) Lab! During your time here, you will be
 
 * **Accept Constructive Criticism**: The feedback from Rose, colleagues, committee members, and course instructors is intended to improve your work. We all must learn from each other and be patient with our experience levels.
 
+## Computational Equipments 
+Our group has access to various high-performance computing allocations and computing clusters. Please refer to [Servers](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Servers) for more details of using these resources. Ph.D. students and postdocs can also request the purchase of laptops, monitors and write pads. Please follow the reimbursement procedure detailed in [Administra](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Administra).
 
 ## Communication
 
-Our group uses several channels of communication. You are expected to participate in all of them.
+Our group uses several channels of communication. You are expected to participate in all of them. 
 
 * **Slack** is our preferred mode of communication within the group. It’s a way to discuss things more interactively and informally than email. Prompt response on Slack is expected during work hours.
 
@@ -32,6 +34,8 @@ Our group uses several channels of communication. You are expected to participat
 * **Github** is where we store and discuss all things software-related. Everyone should have a github account.
 
 ## Travel/Vacation
+
+If you have papers accepted to top conferences or are invited to present at a seminar, these travel expenses should be coordinated via the PI. Please refer to [Administra](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Administra) for the reimbursement procedure.
 
 By university policy, students and postdocs have 4 weeks of vacation per year.
 
