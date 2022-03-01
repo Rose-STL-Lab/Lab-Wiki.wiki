@@ -2,19 +2,29 @@
 
 * [Research](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Research)
    > [Research Taste](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Research#research-taste)
+
    > [Deep Learning](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Research#deep-learning)
+
    > [Optimization](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Research#optimization)
+
    > [Tensor Methods](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Research#tensor-methods)
+
    > [Spatiotemporal Modeling](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Research#spatiotemporal-modeling)
 
 
 * [Advice](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Advice)
    > [Lab Manifesto](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Advice#lab-manifesto)
+
    > [PhD Applicants](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Advice#advice-for-phd-applicants)
+
    > [Early Career PhD](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Advice#advice-for-early-career-phd-in-cs)
+
    > [Graduating PhD](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Advice#advice-for-graduating-phd-in-cs)
+
    > [Math Writing](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Advice#mathematical-writing)
+
    > [ML Paper Writing](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Advice#machine-learning-paper-writing)
+
    > [Presentation](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Advice#advice-for-presentation)
 
 * [Server](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Servers)
