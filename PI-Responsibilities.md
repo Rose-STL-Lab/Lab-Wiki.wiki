@@ -4,7 +4,7 @@ As the group leader and the PI, Rose has a unique and challenging range of respo
 
 * **Obtain Funding**: Scientific research is expensive! A single Ph.D. student or postdocs costs more than $100K per year. A central role of the PI is to obtain grant funding to support our work, without which no research could happen. Of course, the success of the research proposals also largely depends on the quality of our scientific work. 
 
-* **Provide Scientific Mentoring**: It is the PI’s responsibility to help the junior members in the group develop into mature, independent scientists, capable of defining and executing their own research programs. Please refer to [Advice](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Advice) on the wiki page for various advice on research, presentation, and career development.
+* **Provide Scientific Mentoring**: It is the PI’s responsibility to help the junior members in the group develop into mature, independent scientists, capable of defining and executing their own research programs. 
 
 * **Set Goals and Timelines**: The PI can help give structure to your project by defining specific milestones and timelines for their completion. Some people prefer to be closely managed in this way, while others may prefer a more hands-off approach.
 
