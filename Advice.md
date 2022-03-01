@@ -39,3 +39,6 @@ in Research/Academia](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.
 - [How to Speak by Patrick Winston](https://www.youtube.com/watch?v=Unzc731iCUY&ab_channel=MITOpenCourseWare)
 - [Poster Template](https://www.overleaf.com/2975248322tfbnjrthccwt)
 - [Presentation Template](https://docs.google.com/presentation/d/1pZeoVm_3KUMrhhFEIAuULUaLhTH4w83lvn7s_Hvwizw/edit#slide=id.p)
+
+## Randon
+- [The Real UCSD](https://docs.google.com/document/d/1sCIS-4ri1eGLZVwUCJZ-CyRqoDuiUCM_Mp1UUdJcxVk/edit#bookmark=id.a4ell43rc3eq)
