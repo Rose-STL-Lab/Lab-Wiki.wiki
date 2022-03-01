@@ -16,7 +16,7 @@ As the group leader and the PI, Rose has a unique and challenging range of respo
 
 * **Provide Moral Support**: Graduate school, and research in general, can be an emotional roller coaster. Rose has been through these challenges personally and is always available to listen and provide advice.
 
-* **Provide Material Support**: You are never expected to spend any of your personal finances on anything related to research. All conference travel, computer supplies, books, etc. etc. can be paid for with grant support. These expenses should be coordinated via the PI. Please refer to [Administra](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Administra) for the reimbursement procedure.
+* **Provide Material Support**: You are never expected to spend any of your personal finances on anything related to research. All conference travel, computer supplies, books, etc. etc. can be paid for with grant support. 
 
 * **Provide Recommendation Letters**: You need them for almost every career move.
 
