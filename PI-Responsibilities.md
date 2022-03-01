@@ -10,13 +10,13 @@ As the group leader and the PI, Rose has a unique and challenging range of respo
 
 * **Provide Feedback**: The PI is expected to provide feedback on all aspects of research, including defining hypotheses and formulating questions; identifying specific methods and technical approaches; identifying relevant datasets; writing and debugging scientific code; producing figures and visualizations; managing data; and writing and editing papers. Feedback is also available on course selection, overall career goals, and long-term strategy.
 
-* **Oversee the Publication Process**: Published paper are the main output of our team. In machine learning, we primarily publish in AI/ML conferences. The PI can help identify when results are ready to publish, select which journals to target, and help manage the ups and downs of the revision process.
+* **Oversee the Publication Process**: Published paper are the main output of our team. In machine learning, we primarily publish in AI/ML conferences. The PI can help identify when results are ready to publish, select which conferences to target, and help manage the ups and downs of the rebuttal/revision/publishing process.
 
-* **Define the Technical Approach**: Software and computing infrastructures are very important to our group. The PI is working hard to provide a software and hardware environment that enables everyone else to be as productive as possible.
+* **Define the Technical Approach**: Software and computing infrastructures are very important to our group. The PI is working hard to provide a software and hardware environment that enables everyone else to be as productive as possible. Please refer to [Servers](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Servers) page for more information.
 
 * **Provide Moral Support**: Graduate school, and research in general, can be an emotional roller coaster. Rose has been through these challenges personally and is always available to listen and provide advice.
 
-* **Provide Material Support**: You are never expected to spend any of your personal finances on anything related to research. All conference travel, computer supplies, books, etc. etc. can be paid for with grant support. 
+* **Provide Material Support**: You are never expected to spend any of your personal finances on anything related to research. All conference travel, computer supplies, books, etc. etc. can be paid for with grant support. Please refer to [Administra](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Administra) for reimbursement procedure.
 
 * **Provide Recommendation Letters**: You need them for almost every career move.
 
