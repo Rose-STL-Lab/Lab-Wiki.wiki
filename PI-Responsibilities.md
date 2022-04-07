@@ -24,7 +24,7 @@ As the group leader and the PI, Rose has a unique and challenging range of respo
 
 * **Teach Classes**: Oh yeah, as a professor, the PI’s main job is to teach at least one course for semester, which occupies a large fraction of available time and effort.
 
-* **Departmental Service**: The PI has lots of responsibilities to the department, including attending department meetings, participating in committees, and serving on student masters meetings / qualifying exams / thesis proposals / thesis defenses.
+* **Departmental Service**: The PI has lots of responsibilities to the department, including attending department meetings, participating in committees, and serving on student research exams / qualifying exams / thesis proposals / thesis defenses.
 
 * **Community Service**: The PI is expected to participate in professional organizations (e.g. ACM), serve as area chair of conferences (e.g. ICML, NeurIPS, etc) and review papers and proposals (e.g. NSF, DOE) on an ongoing basis.
 
