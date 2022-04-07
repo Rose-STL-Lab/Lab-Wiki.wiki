@@ -26,7 +26,7 @@ As the group leader and the PI, Rose has a unique and challenging range of respo
 
 * **Departmental Service**: The PI has lots of responsibilities to the department, including attending department meetings, participating in committees, and serving on student masters meetings / qualifying exams / thesis proposals / thesis defenses.
 
-* **Community Service**: The PI is expected to participate in professional organizations (e.g. AGU, AMS) and review papers and proposals on an ongoing basis.
+* **Community Service**: The PI is expected to participate in professional organizations (e.g. ICML, NeurIPS, ICLR, KDD, etc) and review papers and proposals on an ongoing basis.
 
 * **Do Personal Research**: On top of the above, believe it or not, the PI still has their own personal research projects which they occasionally attempts to find time to work on.
 
