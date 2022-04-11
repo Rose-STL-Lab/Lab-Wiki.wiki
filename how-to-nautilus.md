@@ -78,3 +78,21 @@ And then you can open a pod (like in the documentation page) to move stuff in, a
 
 
 -- 07/27/2021 sophiasun@eng.ucsd.edu 
+
+## SHM Pytorch Issue
+There is a chance that there can be shared memory limit issues with Pytorch when data sizes are large. To avoid this, point the `/dev/shm` volume to the memory. Below is a part of a dummy `.yaml` file. Add the lines at proper places in your file.
+
+```
+spec:
+  volumes:
+  - name: dshm
+    emptyDir:
+      medium: Memory
+  containers:
+  - image:  image-name #specify your image name here
+    volumeMounts:
+      - mountPath: /dev/shm
+        name: dshm
+```
+
+-- 04/11/2022 rpatil@ucsd.edu
