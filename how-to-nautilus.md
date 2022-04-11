@@ -95,4 +95,6 @@ spec:
         name: dshm
 ```
 
+This approach, however, will cause that the SHM memory limit will be half of the total RAM allotted.
+
 -- 04/11/2022 rpatil@ucsd.edu
