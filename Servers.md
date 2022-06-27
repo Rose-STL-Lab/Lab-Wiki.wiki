@@ -9,7 +9,7 @@
 - Contact Rose to approve your username 
 
 ## Access UCSD Nautilus Clusters
-- Create an account with [Nautilus](https://nautilus.optiputer.net/)
+- Create an account with [Nautilus](https://portal.nrp-nautilus.io/)
 - Use your AD account if you are currently a UCSD student
 - Specify roseyu as your faculty sponsor
 - Contact Rose for namespace
