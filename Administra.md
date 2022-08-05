@@ -1,7 +1,4 @@
-Lab Admin: 
-
-Pilar Alarcon 
-
+Lab Admin: Pilar Alarcon 
 
 Admin Email: <pilaralarcon@ucsd.edu>,  roseyu-admin@eng.ucsd.edu
 
