@@ -13,6 +13,12 @@ Admin Email: <pilaralarcon@ucsd.edu>,  roseyu-admin@eng.ucsd.edu
 - Send the registration page to admin
 - Admin will pay for the registration or you can request reimbursement afterward
 
+## Conference Travel
+- Fill the [Business Travel Form](https://blink.ucsd.edu/_files/travel-tab/Student%20Certification%20for%20Business%2005.pdf)
+- Send Rose for signature
+- The maximum travel budget is $1500 for domestic travel and $3000 for international travel
+- Keep all the itemized receipts (showing tax, name, travel dates, payment method, class, etc)
+
 ## Recommendation Letter
 - Email Rose to get approval 
 - pls write a few paragraphs for your project in my lab. The paragraph should be in the third person pronouns. Describe in detail
