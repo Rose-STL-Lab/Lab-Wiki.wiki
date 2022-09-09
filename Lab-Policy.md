@@ -16,7 +16,7 @@ Please note that this document is not a substitute for university rules and regu
 
 * **Communicate with the group**: participate in group events, be present at the office, and be available via communication channels.
 
-* **Take care of yourself**: your physical and mental health is paramount.
+* **Take care of yourself**: your physical and mental health is paramount. Check out [Lets talk program](https://caps.ucsd.edu/services/letstalk.html#Computer-Science-&-Engineering-)
 
 ## Research 
 
