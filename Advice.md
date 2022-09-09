@@ -43,3 +43,4 @@ in Research/Academia](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.
 ## Random
 - [The Real UCSD](https://docs.google.com/document/d/1sCIS-4ri1eGLZVwUCJZ-CyRqoDuiUCM_Mp1UUdJcxVk/edit#bookmark=id.a4ell43rc3eq)
 - [San Diego Bucket List](https://docs.google.com/document/d/1N6H4t9CsWJXSUbd96Ut6OLRk-6L17U0EYS4GvX46rAk/edit)
+- [Chinese Restaurant List](https://byshen.github.io/sdfood/)
