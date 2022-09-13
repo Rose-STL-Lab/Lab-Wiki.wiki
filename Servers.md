@@ -1,14 +1,9 @@
 ## Access UCSD CSE server
 - Create an account with [north/south/west/east].ucsd.edu
-- Contact CSE-Help for account details
+- Contact Zihao Zhou (ziz244@ucsd.edu) with username/password
+- Contact CSE-Help for technical help
 
-## Access SDSC 
-- Create an account with [XSEDE](https://portal.xsede.org/user-guides)
-- Specify roseyu as your faculty sponsor
-- Use Bridge2/PSC for computation 
-- Contact Rose to approve your username 
-
-## Access UCSD Nautilus Clusters
+## Access UCSD Nautilus Clusters [Preferred]
 - Create an account with [Nautilus](https://portal.nrp-nautilus.io/)
 - Use your AD account if you are currently a UCSD student
 - Specify roseyu as your faculty sponsor
@@ -16,6 +11,13 @@
 - More [tips](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Nautilus-User-Guide) about using Nautilus 
 - Image with useful development packages (e.g. PyTorch, Tensorflow, Numpy, etc):
     * `image: gitlab-registry.nrp-nautilus.io/r2zheng/torch-tf`
+
+## Access SDSC 
+- Create an account with [XSEDE](https://portal.xsede.org/user-guides)
+- Specify roseyu as your faculty sponsor
+- Use Bridge2/PSC for computation 
+- Contact Rose to approve your username 
+
 ## Cloud Computing Resources 
 
 - [Google Cloud Platform](https://cloud.google.com/)
