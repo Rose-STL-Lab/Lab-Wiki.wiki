@@ -49,7 +49,7 @@ Travel dates for vacation and non-vacation remote work must be approved by Rose.
 
 ## Individual Meeting
 
-You are expected to communicate your research progress and challenges to Rose regularly. Depending on your preference, you can either meet with Rose on a weekly basis or set up impromptu meetings. You can find Rose's time availability on her [Google calendar](https://calendar.google.com/calendar/u/0?cid=eXVxaS5yb3NlQGdtYWlsLmNvbQ). Check with Rose beforehand and send a calendar invite.
+You are expected to communicate your research progress and challenges to Rose regularly. Depending on your preference, you can either meet with Rose on a weekly basis or set up impromptu meetings. You can find Rose's time availability on her [Google calendar](https://calendar.google.com/calendar/u/0/embed?src=roseyu@eng.ucsd.edu). Check with Rose beforehand and send a calendar invite.
 
 ## Group Meeting
 
