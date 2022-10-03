@@ -15,7 +15,7 @@ A quick (but maybe not optimal?) way to get started on nautilus. do these first.
 * There is only 1 node for requesting a Tesla V100 GPU
 * Attach a persistent volume to your pod for saving data and results (i.e. model torch files .pth)
 * Support for nautilus is available through [rocketchat](https://element.nrp-nautilus.io/#/room/#general:matrix.nrp-nautilus.io)
-* [Dashboard](https://grafana.nrp-nautilus.io/d/dRG9q0Ymz/k8s-compute-resources-namespace-gpus?orgId=1&refresh=30s&var-namespace=spatiotemporal-decision-making) to monitor compute resources and memory use. **important**
+* [Dashboard](https://grafana.nrp-nautilus.io/d/dRG9q0Ymz/k8s-compute-resources-namespace-gpus?orgId=1&refresh=30s&var-namespace=spatiotemporal-decision-making) to monitor compute resources and memory use. **important!**
 ​
 ## Pods and Jupyter Pods
 If you have never used kubernetes and nautilus before, the [ml pod tutorial](https://pacificresearchplatform.org/userdocs/running/jupyter/) is a good way to start. Following through is a good way to learn basic commands and debugging techniques.
