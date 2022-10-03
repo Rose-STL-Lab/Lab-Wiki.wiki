@@ -5,7 +5,7 @@
 
 ## Nautilus Learning Curve Notes:
 * [Getting started notes](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/how-to-nautilus)
-* [Data transfer using S3]() 
+* [Data transfer using S3](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Data-transfer-using-s3-(Nautilus)) 
 * Pods running with Jupiter notebook are destroyed in 6 hrs
 * Data and code dependencies can be saved in a docker image
 * Batch jobs are recommended for running longer jobs without babysitting
