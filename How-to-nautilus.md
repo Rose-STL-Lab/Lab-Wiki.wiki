@@ -1,13 +1,21 @@
 # How to nautilus
 ​
-A quick (and probably not optimal) way to get started on nautilus. 
-​
+A quick (but maybe not optimal?) way to get started on nautilus. do these first.
 
-[Overall quick start documentation](https://ucsd-prp.gitlab.io/userdocs/start/quickstart/)
+* [Quick start](https://ucsd-prp.gitlab.io/userdocs/start/quickstart/)
+* [GPU pods](https://ucsd-prp.gitlab.io/userdocs/running/gpu-pods/)
+* [ML/Jupyter pod tutorial](https://ucsd-prp.gitlab.io/userdocs/development/jupyterhub/) 
+* [Very responsive IT support](https://element.nrp-nautilus.io/#/room/#general:matrix.nrp-nautilus.io)
 
-​
-[Very responsive IT support](https://element.nrp-nautilus.io/#/room/#general:matrix.nrp-nautilus.io)
-​
+## Nautilus Learning Curve Notes:
+* Pods running with Jupiter notebook are destroyed in 6 hrs
+* Data and code dependencies can be saved in a docker image
+* Batch jobs are recommended for running longer jobs without babysitting
+* When specifying a GPU type you need to add the affinity definition under template/spec in the YAML file
+* There is only 1 node for requesting a Tesla V100 GPU
+* Attach a persistent volume to your pod for saving data and results (i.e. model torch files .pth)
+* Support for nautilus is available through [rocketchat](https://element.nrp-nautilus.io/#/room/#general:matrix.nrp-nautilus.io)
+* [Dashboard](https://grafana.nrp-nautilus.io/d/dRG9q0Ymz/k8s-compute-resources-namespace-gpus?orgId=1&refresh=30s&var-namespace=spatiotemporal-decision-making) to monitor compute resources and memory use. **important**
 ​
 ## Pods and Jupyter Pods
 If you have never used kubernetes and nautilus before, the [ml pod tutorial](https://pacificresearchplatform.org/userdocs/running/jupyter/) is a good way to start. Following through is a good way to learn basic commands and debugging techniques.
