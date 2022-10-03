@@ -8,9 +8,13 @@
 - Use your AD account if you are currently a UCSD student
 - Specify roseyu as your faculty sponsor
 - Contact Rose for namespace
-- More [tips](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Nautilus-User-Guide) about using Nautilus 
 - Image with useful development packages (e.g. PyTorch, Tensorflow, Numpy, etc):
     * `image: gitlab-registry.nrp-nautilus.io/r2zheng/torch-tf`
+
+## How to Nautilus?
+- Student contributed [doc](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/how-to-nautilus): Common bugs, persistent storage, useful links, debugging tips. Please add if you figured something out!
+- [Data transfer using S3](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Data-transfer-using-s3-(Nautilus)) 
+- [Dashboard](https://grafana.nrp-nautilus.io/d/dRG9q0Ymz/k8s-compute-resources-namespace-gpus?orgId=1&refresh=30s&var-namespace=spatiotemporal-decision-making) to monitor compute resources and memory use. 
 
 ## Access SDSC 
 - Create an account with [XSEDE](https://portal.xsede.org/user-guides)
