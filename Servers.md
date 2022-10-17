@@ -16,6 +16,11 @@
 - [Data transfer using S3](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Data-transfer-using-s3-(Nautilus)) 
 - [Dashboard](https://grafana.nrp-nautilus.io/d/dRG9q0Ymz/k8s-compute-resources-namespace-gpus?orgId=1&refresh=30s&var-namespace=spatiotemporal-decision-making) to monitor compute resources and memory use. 
 
+## Access [NERSC](https://www.nersc.gov/) 
+- Ask Rose for access to Lawrence Berkeley National Lab facilities
+- Create an account following the instruction sent to your email 
+- Log in to [IRIS](https://iris.nersc.gov/login) to manage your programs
+
 ## Access SDSC 
 - Create an account with [XSEDE](https://portal.xsede.org/user-guides)
 - Specify roseyu as your faculty sponsor
