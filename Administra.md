@@ -8,7 +8,7 @@ Admin Email: <pilaralarcon@ucsd.edu>,  roseyu-admin@eng.ucsd.edu
 ##  Laptop Purchasing 
 - Fill the [Electronic Purchase Form](http://www-bfs.ucsd.edu/dis/pdf/EmployeeAgreement-ElectronicCommunications.pdf)
 - Email admin with equipment specs
-- Copy Rose for awareness
+- Copy Rose on the email for awareness
 
 ## Conference Registration
 - Send the registration page to admin
