@@ -23,3 +23,7 @@ Tutorial
 ## Spatiotemporal Modeling
 Tutorial
 - [Physics-Guided Learning for Large-Scale Spatiotemporal Data](https://drive.google.com/file/d/1DH8U3CjEW1gPG3QNER2MLLw0aUjH1Ziz/view)
+
+## Climate + ML
+Tutorial
+- [Graduate Climate Conference 2022](https://github.com/salvaRC/GCC2022-climate-machine-learning-workshop/blob/master/GCC-Climate-ML-workshop.ipynb) (this one is more targeted towards those coming from the climate side)
