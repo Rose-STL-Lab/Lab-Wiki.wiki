@@ -2,6 +2,7 @@
 - Create an account with [north/south/west/east].ucsd.edu
 - Contact Zihao Zhou (ziz244@ucsd.edu) with username/password
 - Contact CSE-Help for technical help
+- Monitor usage at https://[north/south].ucsd.edu/grafana
 
 ## Access UCSD Nautilus Clusters [Preferred]
 - Create an account with [Nautilus](https://portal.nrp-nautilus.io/)
