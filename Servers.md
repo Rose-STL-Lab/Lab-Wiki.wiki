@@ -1,7 +1,7 @@
 ## Access UCSD CSE server
 - Create an account with [north/south/west/east].ucsd.edu
 - Contact Zihao Zhou (ziz244@ucsd.edu) with username/password
-- Contact Zihao ZHou or CSE-Help for technical help
+- Contact Zihao Zhou or CSE-Help for technical help
 - Monitor usage at https://[north/south].ucsd.edu/grafana
 
 ## Connectivity to UCSD CSE server
