@@ -1,8 +1,27 @@
 ## Access UCSD CSE server
 - Create an account with [north/south/west/east].ucsd.edu
 - Contact Zihao Zhou (ziz244@ucsd.edu) with username/password
-- Contact CSE-Help for technical help
+- Contact Zihao ZHou or CSE-Help for technical help
 - Monitor usage at https://[north/south].ucsd.edu/grafana
+
+## Connectivity to UCSD CSE server
+- UCSD CSE server is accessible under UCSD intranet
+- You may connect the server in three ways:
+  1. First `ssh guest@zihaozhou.ucsd.edu` and then ssh to the server; See slack-general for the private key
+  2. Connect to UCSD VPN; See [here](https://blink.ucsd.edu/technology/network/connections/off-campus/VPN/) for the instruction
+  3. Connect the [Vless](https://github.com/XTLS/Xray-core) proxy; See slack-general for the link
+- The server is restricted to access a few domains, not including github.com and docker.io
+- You may tunnel this firewall by setting:
+  ```
+  export http_proxy='http://localhost:1080/'
+  export https_proxy='https://localhost:1080/'
+  ```
+  and add a line to 
+  ```
+  Host github.com
+      ...
+      ProxyCommand nc -X connect -x 127.0.0.1:1080 %h %p
+  ```
 
 ## Access UCSD Nautilus Clusters [Preferred]
 - Create an account with [Nautilus](https://portal.nrp-nautilus.io/)
