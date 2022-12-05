@@ -16,7 +16,7 @@
   export http_proxy='http://localhost:1080/'
   export https_proxy='https://localhost:1080/'
   ```
-  and add a line to 
+  and add a line to `.ssh/config`
   ```
   Host github.com
       ...
