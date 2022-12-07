@@ -15,6 +15,8 @@
   ```
   export http_proxy='http://localhost:1080/'
   export https_proxy='https://localhost:1080/'
+  git config --global http.proxy 127.0.0.1:1080
+  git config --global https.proxy 127.0.0.1:1080
   ```
   and add a line to `.ssh/config`
   ```
