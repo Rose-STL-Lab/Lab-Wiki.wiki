@@ -1,5 +1,5 @@
-## Access UCSD CSE server
-- [north/south/west/east].ucsd.edu
+## Access UCSD CSE Shared server
+- Access Jupyter Lab at [north/south/west/east].ucsd.edu
 - Contact Zihao Zhou (ziz244@ucsd.edu) for account creation
 - Contact Zihao Zhou or CSE-Help for technical help
 - Monitor usage at https://[north/south/west/east].ucsd.edu/grafana
