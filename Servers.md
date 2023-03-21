@@ -92,7 +92,7 @@ Host github.com
 - [User Guide](https://cpb-us-w2.wpmucdn.com/express.northeastern.edu/dist/1/43/files/2019/08/GettingStartedGuide-1.pdf)
 
 
- ## Setup environment
+ ## Setup Environment
 - Installing CUDA on lab servers [[documentation|install_cuda]]  
 
 - Setting up Python environments: [[tips|python_env]]
