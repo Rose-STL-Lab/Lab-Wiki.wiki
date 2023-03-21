@@ -17,8 +17,7 @@
   3. Connect the [VMess](https://github.com/XTLS/Xray-core) proxy; See Slack-server for the link
 - The server is restricted to access a few domains, excluding github.com and docker.io
 
-To connect to Github or other outside sites on the shared servers:
-
+- To connect to Github or other outside sites on the shared servers:
 1. Add to your shell start-up script (enable http(s) proxy)
 
 ```
