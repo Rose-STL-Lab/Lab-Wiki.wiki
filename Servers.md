@@ -1,12 +1,12 @@
+## Access UCSD CSE server
+- [north/south/west/east].ucsd.edu
+- Contact Zihao Zhou (ziz244@ucsd.edu) for account creation
+- Contact Zihao Zhou or CSE-Help for technical help
+- Monitor usage at https://[north/south/west/east].ucsd.edu/grafana
+
 ## Access UCSD RoseLab Server
 - See https://roselab1.ucsd.edu/ for navigation
 - See https://rose-stl-lab.github.io/ for the documentation
-
-## Access UCSD CSE server
-- Create an account with [north/south/west/east].ucsd.edu
-- Contact Zihao Zhou (ziz244@ucsd.edu) with username/password
-- Contact Zihao Zhou or CSE-Help for technical help
-- Monitor usage at https://[north/south].ucsd.edu/grafana
 
 ## Connectivity to UCSD CSE server
 - UCSD CSE server is accessible under UCSD intranet
