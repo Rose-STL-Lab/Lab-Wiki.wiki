@@ -1,3 +1,7 @@
+## Access UCSD RoseLab Server
+- See https://roselab1.ucsd.edu/ for navigation
+- See https://rose-stl-lab.github.io/ for the documentation
+
 ## Access UCSD CSE server
 - Create an account with [north/south/west/east].ucsd.edu
 - Contact Zihao Zhou (ziz244@ucsd.edu) with username/password
