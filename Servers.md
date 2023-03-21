@@ -7,7 +7,7 @@
 ## Access UCSD RoseLab Server
 - Fill the [Google form](https://docs.google.com/forms/d/e/1FAIpQLSdKIzsrn1DulFZEW8esUrMVuYtKyMMxax1foBDrDM7OqMb58A/viewform?usp=pp_url) to request an account
 - See https://roselab1.ucsd.edu/ for navigation
-- See https://rose-stl-lab.github.io/ for the documentation
+- See https://rose-stl-lab.github.io/ for documentation
 
 ## Connectivity to UCSD CSE server
 - UCSD CSE server is accessible under UCSD intranet
