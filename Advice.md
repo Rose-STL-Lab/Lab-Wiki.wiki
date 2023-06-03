@@ -32,6 +32,7 @@ in Research/Academia](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.
 - [How We Write Rebuttals](https://medium.com/@deviparikh/how-we-write-rebuttals-dc84742fece1)
 - [How to ML Papers](https://docs.google.com/document/d/16R1E2ExKUCP5SlXWHr-KzbVDx9DBUclra-EbU8IB-iE/edit)
 - [Paper figure visualization code](https://colab.research.google.com/drive/1ZmIhLVfxbj6ATIBg97RBJhFNs-6QWrik#scrollTo=G9OXgSZTPBoQ)
+- [Submitting and formatting a paper for ArXiv from Overleaf](https://docs.google.com/document/d/1yj_JsHs2bfgMMWeIVNKDRKHpnLnkgKEGksMwdCfMD1k/edit?usp=sharing)
 
 ## Advice for Presentation
 - [Speaker Training](https://drive.google.com/drive/folders/1pCzjGfyQ6lQZ2p9DK8ECbIwQe6TLH7IC?usp=sharing)
