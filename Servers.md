@@ -1,7 +1,6 @@
 ## Access UCSD CSE Shared server
-- Contact Zihao Zhou (ziz244@ucsd.edu) for account creation
+- Fill the [Google form](https://forms.gle/CmyDHJAwnJXw83799) to request an account
 - Contact Zihao Zhou or CSE-Help for technical help
-- Access Jupyter Lab at https://[north/south/west/east].ucsd.edu
 - Monitor usage at https://[north/south/west/east].ucsd.edu/grafana
 
 ## Access UCSD RoseLab Server
