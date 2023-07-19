@@ -6,7 +6,7 @@
   - A100 is about 4.7x.
   - V100 is about 1.34x.
   - T4, P4, K80, P100 are all < 0.5x and could not be recommended
-- You may freely request 4xA10 or 1xA100, depending on their ML workloads. Before the deadline / ready for batch running, students may request 4xA100. 
+- You may freely request 4xA10 or 1xA100, depending on their ML workloads. Before the deadline / ready for batch running, You may request 4xA100. 
 
 ## Access UCSD CSE Shared server
 - Fill the [Google form](https://forms.gle/CmyDHJAwnJXw83799) to request an account
