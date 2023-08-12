@@ -7,6 +7,9 @@
 - [[Tricks|deep_learning]] and tips  for training deep neural networks 
 - [Physics-Guided Deep Learning for Dynamical Systems](https://arxiv.org/abs/2107.01272.pdf)
 
+## Equivariant CNNs
+- [Group Convolution and Steerable CNNs Tutorial](https://github.com/Rui1521/Symmetry-Tutorial)
+
 ## Optimization 
 Tutorial 
 - [Optimization Methods for Large-Scale Machine Learning](https://arxiv.org/pdf/1606.04838.pdf)
