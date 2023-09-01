@@ -6,8 +6,9 @@ Admin Email: <pilaralarcon@ucsd.edu>
 - [The Real UCSD:Tips and Advice](https://docs.google.com/document/d/1sCIS-4ri1eGLZVwUCJZ-CyRqoDuiUCM_Mp1UUdJcxVk/edit?usp=sharing)
 
 ##  Laptop Purchasing 
-- Fill the [Electronic Purchase Form](http://www-bfs.ucsd.edu/dis/pdf/EmployeeAgreement-ElectronicCommunications.pdf)
-- Email admin with equipment specs
+- Find the equipment specs satisfying the budget
+- Use student discounts if you qualify 
+- Email admin with equipment specs and purchase page
 - Copy Rose on the email for awareness
 
 ## Conference Registration
