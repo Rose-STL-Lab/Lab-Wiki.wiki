@@ -1,6 +1,6 @@
-Lab Admin: Pilar Alarcon 
+Lab Admin: Pilar Alarcon <pilaralarcon@ucsd.edu>
 
-Admin Email: <pilaralarcon@ucsd.edu>
+Admin Email: <roseyu-admin@ucsd.edu>
 
 ## Getting around UCSD
 - [The Real UCSD:Tips and Advice](https://docs.google.com/document/d/1sCIS-4ri1eGLZVwUCJZ-CyRqoDuiUCM_Mp1UUdJcxVk/edit?usp=sharing)
@@ -29,6 +29,6 @@ Admin Email: <pilaralarcon@ucsd.edu>
 - > How significant were your contributions
 - > What is the outcome of your research
 - Send the draft letter to Rose <roseyu@ucsd.edu>
-- Use <pilaralarcon@ucsd.edu> for your applications
+- Use Admin email <roseyu-admin@ucsd.edu> for your applications
 - Contact Rose's Admin <pilaralarcon@ucsd.edu> for any follow-up questions
 
