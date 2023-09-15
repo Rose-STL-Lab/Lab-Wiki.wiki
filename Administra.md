@@ -1,4 +1,4 @@
-Lab Admin: Pilar Alarcon <pilaralarcon@ucsd.edu>
+Lab Admin: Stefani Hopkins <sthopkins@ucsd.edu>
 
 Admin Email: <roseyu-admin@ucsd.edu>
 
@@ -18,11 +18,11 @@ Admin Email: <roseyu-admin@ucsd.edu>
 - Send Google calendar invite and reminder for the meetings
 
 ## Conference Registration
-- Send the registration page to admin
+- Send the registration page to the admin
 - Admin will pay for the registration or you can request reimbursement afterward
 
 ## Conference Travel
-- Fill the [Business Travel Form](https://blink.ucsd.edu/_files/travel-tab/Student%20Certification%20for%20Business%2005.pdf)
+- Fill out the [Business Travel Form](https://blink.ucsd.edu/_files/travel-tab/Student%20Certification%20for%20Business%2005.pdf)
 - Send Rose for signature
 - The maximum travel budget is $1500 for domestic travel and $3000 for international travel
 - Keep all the itemized receipts (showing tax, name, travel dates, payment method, class, etc)
@@ -36,5 +36,5 @@ Admin Email: <roseyu-admin@ucsd.edu>
 - > What is the outcome of your research
 - Send the draft letter to Rose <roseyu@ucsd.edu>
 - Use Admin email <roseyu-admin@ucsd.edu> for your applications
-- Contact Rose's Admin <pilaralarcon@ucsd.edu> for any follow-up questions
+- Contact Rose's Admin <sthopkins@ucsd.edu> for any follow-up questions
 
