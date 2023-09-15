@@ -11,6 +11,12 @@ Admin Email: <roseyu-admin@ucsd.edu>
 - Email admin with equipment specs and purchase page
 - Copy Rose on the email for awareness
 
+## Reading Group Organizing
+- Send out a Doodle to figure out the reading group time 
+- Send a Google doc to gather paper suggestions
+- Figure out the paper presentation schedule
+- Send Google calendar invite and reminder for the meetings
+
 ## Conference Registration
 - Send the registration page to admin
 - Admin will pay for the registration or you can request reimbursement afterward
