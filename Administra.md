@@ -29,11 +29,15 @@ Admin Email: <roseyu-admin@ucsd.edu>
 
 ## Recommendation Letter
 - Email Rose <roseyu@ucsd.edu> to get approval 
-- pls write a few paragraphs for your project in my lab. The paragraph should be in the third person pronouns. Describe in detail
+- If you participated in research projects, pls write a few paragraphs for your project in my lab. The paragraph should be in the third person pronouns. Describe in detail
 - > What and how long was your involvement with my lab
 - > What were your contributions
 - > How significant were your contributions
 - > What is the outcome of your research
+- If you did not participate in research projects, pls write a few paragraphs for your course performance. The paragraph should be in the third person pronouns. Describe in detail
+- > What class did you take with me
+- > What was your grade and final ranking
+- > What made you stand out from the class
 - Send the draft letter to Rose <roseyu@ucsd.edu>
 - Use Admin email <roseyu-admin@ucsd.edu> for your applications
 - Contact Rose's Admin <sthopkins@ucsd.edu> for any follow-up questions
