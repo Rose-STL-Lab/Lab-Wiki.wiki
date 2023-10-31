@@ -2,6 +2,7 @@
 - [You and Your Research](http://www.cs.virginia.edu/~robins/YouAndYourResearch.html)
 - [Demystifying Good Research](https://bigaidream.gitbooks.io/tech-blog/content/2014/de-mystifying-good-research.html)
 - [Group Discussion: What is good research](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/What-is-good-research)
+- [Research Proposal Template](https://docs.google.com/document/d/18JL77YFr9bIIW5oNc6piONCpdnTeqNLaGU3IVRjmoAI/edit?usp=sharing)
 
 ## Deep Learning
 - [[Tricks|deep_learning]] and tips  for training deep neural networks 
