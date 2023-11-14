@@ -2,6 +2,8 @@
 
 * [Research](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Research)
    > [Research Taste](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Research#research-taste)
+   
+   > [Research Template](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Research#research-template)
 
    > [Deep Learning](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Research#deep-learning)
 
