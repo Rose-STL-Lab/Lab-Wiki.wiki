@@ -35,4 +35,5 @@ Tutorial
 
 ## Climate + ML
 Tutorial
-- [Graduate Climate Conference 2022](https://github.com/salvaRC/GCC2022-climate-machine-learning-workshop/blob/master/GCC-Climate-ML-workshop.ipynb) (this one is more targeted towards those coming from the climate side)
+- [Graduate Climate Conference 2022](https://github.com/salvaRC/GCC2022-climate-machine-learning-workshop/blob/master/GCC-Climate-ML-workshop.ipynb): Note that the notebook is more targeted towards those coming from the climate side.
+- [Analyzing and visualizing realistic global weather data from ERA5](https://github.com/Rose-STL-Lab/convex-diffusion/blob/master/notebooks/2023-11-21-explore-wb2-data.ipynb): You will need to be a member of Rose-STL-lab to access this private repo.
