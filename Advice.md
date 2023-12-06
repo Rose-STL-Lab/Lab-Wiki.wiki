@@ -20,13 +20,13 @@ in Research/Academia](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.
 ## Advice for graduating Ph.D. in CS
 - [Tips for Computer Science Faculty Application](https://yisongyue.medium.com/checklist-of-tips-for-computer-science-faculty-applications-9fd2480649cc)
 
-## Mathematical writing
+## Advice for Mathematical writing
 - [Mathematical Writing](http://jmlr.csail.mit.edu/reviewing-papers/knuth_mathematical_writing.pdf)
 - [A Primer of Mathematical Writing](https://arxiv.org/pdf/1612.04888.pdf)
 - [How to Write Mathematics](https://entropiesschool.sciencesconf.org/data/How_to_Write_Mathematics.pdf)
 - [Google Technical Writing Class](https://developers.google.com/tech-writing/)
 
-## Machine Learning paper writing
+## Advice for Machine Learning paper writing
 - [Paper submission checklist](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Paper-submission-checklist)
 - [Responding to Peer Review](http://matt.might.net/articles/peer-review-rebuttals/)
 - [How We Write Rebuttals](https://medium.com/@deviparikh/how-we-write-rebuttals-dc84742fece1)
@@ -41,6 +41,9 @@ in Research/Academia](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.
 - [Geographic Visualization](https://www.wolfram.com/language/12/geographic-visualization/)
 - [How to Speak by Patrick Winston](https://www.youtube.com/watch?v=Unzc731iCUY&ab_channel=MITOpenCourseWare)
 - [Advice for Poster](https://www.scientifica.uk.com/neurowire/less-is-more-advice-for-keeping-your-poster-concise#:~:text=Use%20bullet%20points%20to%20reduce,short%20and%20your%20writing%20concise.)
+
+## Advice for Conference and Networking
+- [Conference Guide](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Guide-to-Conference)
 
 ## Random
 - [The Real UCSD](https://docs.google.com/document/d/1sCIS-4ri1eGLZVwUCJZ-CyRqoDuiUCM_Mp1UUdJcxVk/edit#bookmark=id.a4ell43rc3eq)
