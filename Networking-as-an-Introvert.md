@@ -14,3 +14,11 @@ While many PhD students and researchers present themselves as highly extroverts,
 * They are very well-equipped to deal with constant noise and stimulation.
 * They develop very close relationships with very few of their friends.
 
+## How to thrive networking as introvert?
+
+* Participate in lab events and go to conferences.
+* Overcome your shyness, build tactics to deal with awkward moments
+*
+
+
+
