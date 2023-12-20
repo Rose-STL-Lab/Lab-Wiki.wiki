@@ -1,4 +1,4 @@
-**How do you know you are an introvert **
+## How do you know you are an introvert 
 
 Introversion and extroversion are solely based on what recharges an individual.
 
