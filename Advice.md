@@ -44,6 +44,7 @@ in Research/Academia](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.
 
 ## Advice for Conference and Networking
 - [Conference Guide](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Guide-to-Conference)
+- [Networking as an Introvert](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Networking-as-an-Introvert)
 
 ## Random
 - [The Real UCSD](https://docs.google.com/document/d/1sCIS-4ri1eGLZVwUCJZ-CyRqoDuiUCM_Mp1UUdJcxVk/edit#bookmark=id.a4ell43rc3eq)
