@@ -50,8 +50,8 @@ This is a quick checklist in terms of content, writing, and formatting before su
 - **Length**
   - Put only one main idea per paragraph
   - Summarize the main idea in the beginning sentence of the paragraph 
-  - Aim for 3-5 sentences per paragraph
-  - Use ``\paragraph`` command to highlight the key words 
+  - Keep your paragraph concise, aim for 3-5 sentences or 8-10 lines per paragraph
+  - Use ``\paragraph`` command to highlight the keywords 
 - **Text**
   - Use simple sentences with fewer compounds/clauses. 
   - Remove orphans (a lone word/few words at the last line of a paragraph)
