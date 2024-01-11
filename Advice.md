@@ -28,9 +28,9 @@ in Research/Academia](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.
 
 ## Advice for Machine Learning paper writing
 - [Paper submission checklist](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Paper-submission-checklist)
+- [How to ML Papers](https://docs.google.com/document/d/16R1E2ExKUCP5SlXWHr-KzbVDx9DBUclra-EbU8IB-iE/edit)
 - [Responding to Peer Review](http://matt.might.net/articles/peer-review-rebuttals/)
 - [How We Write Rebuttals](https://medium.com/@deviparikh/how-we-write-rebuttals-dc84742fece1)
-- [How to ML Papers](https://docs.google.com/document/d/16R1E2ExKUCP5SlXWHr-KzbVDx9DBUclra-EbU8IB-iE/edit)
 - [How to ML Rebuttal](https://docs.google.com/document/d/1cdEypaZXnJ10IckV49iBXEl27gCFnwEhQfLr680Fv18/)
 - [Paper figure visualization code](https://colab.research.google.com/drive/1ZmIhLVfxbj6ATIBg97RBJhFNs-6QWrik#scrollTo=G9OXgSZTPBoQ)
 - [Submitting and formatting a paper for ArXiv from Overleaf](https://docs.google.com/document/d/1yj_JsHs2bfgMMWeIVNKDRKHpnLnkgKEGksMwdCfMD1k/edit?usp=sharing)
