@@ -13,12 +13,15 @@ This is a quick checklist in terms of content, writing, and formatting before su
   - Include papers from relevant journals and conferences, as well as your (potential) reviewers
   - Reduce self-citation or violate anonymity in submissions
 - **Math**
-  - Use macros to simplify the mathematical writing. Refer to [ICLR template](https://github.com/ICLR/Master-Template/tree/master/iclr2021) ``math_commands.tex`` for examples.
-  - Define all the mathematical symbols used in the paper
-  - Differentiate between symbols with bold font, italic font, superscript, subscript, etc
+  - Define all the mathematical symbols used in the paper precisely
   - Specify the dimensions of the variables (scalar, vector, matrix or tensor), for example, $X\in \mathbb{R}^{N\times D}$.
   - Check the correctness of the proofs, ask your peers to double-check  
   - Simplify notations and avoid introducing unnecessary symbols/equations
+- **Figures/Tables**
+  - Refer to [Paper Visualization Code](https://colab.research.google.com/drive/1ZmIhLVfxbj6ATIBg97RBJhFNs-6QWrik#scrollTo=G9OXgSZTPBoQ) for examples of better figures
+  - Add a detailed caption for all figures and tables, explain the content and the conclusion  
+  - Make sure all figures and tables are self-explanatory (readers can understand the figure without referring to the text)
+
 ## Writing
 - **Introduction**
   - Motivate the problem (Why is your research important)
@@ -34,11 +37,10 @@ This is a quick checklist in terms of content, writing, and formatting before su
   - Define the problem rigorously
   - Specify what is the input and output
   - Include a figure to explain the high-level idea  
-  - Explain the high-level idea and zoom-in in on each component
+  - Explain the high-level idea first and then zoom-in to the details of each component
 - **Theory**
   - Arrange theoretical results into Theorem, Lemma and Corollary
-  - Defer the mathematical derivations to appendix 
-  - Use ``amsthm`` package for defining theorem environments
+  - Defer the mathematical derivations to the appendix 
   - Provide an informal summary of the theorem before the actual theoretical statements
   - Sketch high-level ideas of the proof if the proof technique is novel
 - **Experiment**
@@ -49,22 +51,27 @@ This is a quick checklist in terms of content, writing, and formatting before su
 ## Formatting
 - **Length**
   - Put only one main idea per paragraph
-  - Summarize the main idea in the beginning sentence of the paragraph 
-  - Keep your paragraph concise, aim for 3-5 sentences or 8-10 lines per paragraph
+  - Summarize the main idea in the openning sentence of the paragraph 
+  - Keep your paragraph concise, aim for 3-5 sentences or 6-10 lines per paragraph
   - Use ``\paragraph`` command to highlight the keywords 
 - **Text**
-  - Use simple sentences with fewer compounds/clauses. 
-  - Remove orphans (a lone word/few words at the last line of a paragraph)
+  - Use simple sentences with fewer compounds/clauses
+  - Avoid long sentences with complex logic 
+  - Remove orphans in a paragraph (a lone word/few words at the last line of a paragraph)
+  - Improve your writing using [Advice for Math Writing](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Advice#advice-for-mathematical-writing)
+- **Math**
+  - Use ``amsthm`` package for defining theorem environments
+  - Use macros to simplify the mathematical writing. Refer to [ICLR template](https://github.com/ICLR/Master-Template/tree/master/iclr2021) ``math_commands.tex`` for examples.
+  - Differentiate between symbols with bold font, italic font, superscript, subscript, etc
 - **Tables**
   - Use ``booktabs`` package to format the table 
   - Refer to [blog post](https://lazyscientist.wordpress.com/2021/07/23/make-better-tables-in-latex-using-booktabs/) for examples of making better tables in LaTex
   - Boldface the numbers with the best performance 
+  - Use ``\uparrow`` or ``downarrow`` to indicate whether higher or lower indicates better performance
 - **Figures**
   - Have clear legends, axis labels and units
-  - Add a detailed caption, explain the content and the conclusion of the figure  
-  - Make sure the figures are self-explanatory (readers can understand the figure without referring to the text)
+  - Enlarge the font size of labels and legends to be at least the same as the text size
   - Use a consistent color palette and different line styles (readers can understand the figure when printing out in black/white)
-  - Enlarge the label/legend font size to be similar to the text size
   - Include figures as eps or pdf files for better resolution 
 
 - **References**
