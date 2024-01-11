@@ -19,6 +19,7 @@ This is a quick checklist in terms of content, writing, and formatting before su
   - Simplify notations and avoid introducing unnecessary symbols/equations
 - **Figures/Tables**
   - Refer to [Paper Visualization Code](https://colab.research.google.com/drive/1ZmIhLVfxbj6ATIBg97RBJhFNs-6QWrik#scrollTo=G9OXgSZTPBoQ) for examples of better figures
+  - Use [Matplotlib Figure Guide](https://github.com/jbmouret/matplotlib_for_papers) for creating publication quality figures
   - Add a detailed caption for all figures and tables, explain the content and the conclusion  
   - Make sure all figures and tables are self-explanatory (readers can understand the figure without referring to the text)
 
