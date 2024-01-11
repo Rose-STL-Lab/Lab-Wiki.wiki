@@ -34,13 +34,14 @@ This is a quick checklist in terms of content, writing, and formatting before su
   - Include a figure to explain the high-level idea  
   - Explain the high-level idea and zoom-in in on each component
 - **Theory**
-  - Arrange theoretical results into Theorem, Lemma and Corollary 
+  - Arrange theoretical results into Theorem, Lemma and Corollary
+  - Use ``amsthm`` package for defining theorem environments
   - Provide an informal summary of the theorem before the actual math
   - Sketch high-level ideas of the proof
 - **Experiment**
   - Specify the dataset details and experiment setup
   - List all the baselines with references
-  - Include detailed tables and figures for results
+  - Write a paragraph for each table or figure to explain the findings
 ## Formatting
 - **Length**
   - Put only one main idea per paragraph
@@ -51,18 +52,22 @@ This is a quick checklist in terms of content, writing, and formatting before su
   - Use simple sentences with fewer compounds/clauses. 
   - Remove orphans (a lone word/few words at the last line of a paragraph)
 - **Tables**
-  - use ``booktabs`` packages to format the table 
-  - boldface the numbers with the best performance 
+  - Use ``booktabs`` package to format the table 
+  - Refer to [blog post](https://lazyscientist.wordpress.com/2021/07/23/make-better-tables-in-latex-using-booktabs/) for examples of making better tables in LaTex
+  - Boldface the numbers with the best performance 
 - **Figures**
-  - Include legend, axis labels and units
-  - Add a detailed explanation to the caption 
-  - Make sure they are self-explanatory (readers can understand the figure without referring to the text)
-  - Use the consistent color palette and different line style (readers can understand the figure when printing out in black/white)
-  - Enlarge the label/legend font size to be similar to the text size 
+  - Have clear legends, axis labels and units
+  - Add a detailed caption, explain the content and the conclusion of the figure  
+  - Make sure the figures are self-explanatory (readers can understand the figure without referring to the text)
+  - Use a consistent color palette and different line styles (readers can understand the figure when printing out in black/white)
+  - Enlarge the label/legend font size to be similar to the text size
+  - Include figures as eps or pdf files for better resolution 
+
 - **References**
-  - Use Google scholar citation export for bib file
-  - Use \label with \ref for cross-reference of figures/tables
-  - Use \label with \eqref for cross-reference of equations 
+  - Use [Google scholar](https://scholar.google.com/) citation export for BibTex file
+  - If a paper is published in a peer-reviewed venue, cite the published version instead of the arxiv version
+  - Use ``\label`` with ``\ref`` for cross-reference of figures/tables
+  - Use ``\label`` with ``\eqref`` for cross-reference of equations 
 
 
 
