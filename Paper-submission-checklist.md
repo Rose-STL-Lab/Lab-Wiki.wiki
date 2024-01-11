@@ -16,7 +16,7 @@ This is a quick checklist in terms of content, writing, and formatting before su
   - Use macros to simplify the mathematical writing. Refer to [ICLR template](https://github.com/ICLR/Master-Template/tree/master/iclr2021) ``math_commands.tex`` for examples.
   - Define all the mathematical symbols used in the paper
   - Differentiate between symbols with bold font, italic font, superscript, subscript, etc
-  - Specify the dimensions of the variables (scalar, vector, matrix or tensor), for example, $$X\in \mathbb{R}^{N\times D}$$.
+  - Specify the dimensions of the variables (scalar, vector, matrix or tensor), for example, $X\in \mathbb{R}^{N\times D}$.
   - Check the correctness of the proofs
   - Simplify notations and avoid introducing unnecessary symbols/equations
 ## Writing
