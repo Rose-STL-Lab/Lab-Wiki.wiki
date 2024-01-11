@@ -17,7 +17,7 @@ This is a quick checklist in terms of content, writing, and formatting before su
   - Define all the mathematical symbols used in the paper
   - Differentiate between symbols with bold font, italic font, superscript, subscript, etc
   - Specify the dimensions of the variables (scalar, vector, matrix or tensor), for example, $X\in \mathbb{R}^{N\times D}$.
-  - Check the correctness of the proofs
+  - Check the correctness of the proofs, ask your peers to double-check  
   - Simplify notations and avoid introducing unnecessary symbols/equations
 ## Writing
 - **Introduction**
@@ -37,13 +37,15 @@ This is a quick checklist in terms of content, writing, and formatting before su
   - Explain the high-level idea and zoom-in in on each component
 - **Theory**
   - Arrange theoretical results into Theorem, Lemma and Corollary
+  - Defer the mathematical derivations to appendix 
   - Use ``amsthm`` package for defining theorem environments
-  - Provide an informal summary of the theorem before the actual math
-  - Sketch high-level ideas of the proof
+  - Provide an informal summary of the theorem before the actual theoretical statements
+  - Sketch high-level ideas of the proof if the proof technique is novel
 - **Experiment**
   - Specify the dataset details and experiment setup
   - List all the baselines with references
-  - Write a paragraph for each table or figure to explain the findings
+  - Write a separate paragraph for each table or figure to explain the findings
+
 ## Formatting
 - **Length**
   - Put only one main idea per paragraph
