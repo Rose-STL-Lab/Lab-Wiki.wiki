@@ -2,19 +2,21 @@ This is a quick checklist in terms of content, writing, and formatting before su
 
 ## Content
 - **Sections** 
-  - Include all sections: Title, Abstract, Introduction, Related work, Methodology, Theory, Experiments, Conclusion/Discussion
-  - Use the right portion: Introduction/Related work (~20%), Methodology (~20%), Theory (~25%), Experiments (~25%), Conclusion (~5%)
+  - Include all sections: Title, Abstract, Introduction, Related Work, Methodology, Theory, Experiments, Conclusion/Discussion
+  - Use the right portion: Introduction/Related work (~20%), Methodology (~20%), Theory (~25%), Experiments (~25%), Conclusion and Discussion (~5%)
 - **Summary** 
   - Summarize the main contributions in the introduction with ``\itemize`` 
-  - Touch upon contribution to (1) research area, (2) techniques, (3) theory, and (4)applications
-  - Use numbers to highlight the significance of the contributions
+  - Your contributions can include (1) new research areas, (2) novel algorithms or models, (3) insightful theory, and (4) impactful applications
+  - Use numbers to highlight the significance of the contributions. For example, improve the state-of-the-art accuracy by 20%.
 - **Citations**
   - Search [Google Scholar](https://scholar.google.com/) with *keywords* and *cited by* to find related papers
-  - Include papers from your (potential) reviewers
-  - Reduce self-citation
+  - Include papers from relevant journals and conferences, as well as your (potential) reviewers
+  - Reduce self-citation or violate anonymity in submissions
 - **Math**
-  - Define all the mathematical symbols
-  - Specify the dimensions of the variables (scalar, vector, matrix or tensor)
+  - Use macros to simplify the mathematical writing. Refer to [ICLR template](https://github.com/ICLR/Master-Template/tree/master/iclr2021) ``math_commands.tex`` for examples.
+  - Define all the mathematical symbols used in the paper
+  - Differentiate between symbols with bold font, italic font, superscript, subscript, etc
+  - Specify the dimensions of the variables (scalar, vector, matrix or tensor), for example, $$X\in \mathbb{R}^{N\times D}$$.
   - Check the correctness of the proofs
   - Simplify notations and avoid introducing unnecessary symbols/equations
 ## Writing
