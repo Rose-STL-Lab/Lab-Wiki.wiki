@@ -23,11 +23,16 @@
 
    > [Graduating PhD](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Advice#advice-for-graduating-phd-in-cs)
 
-   > [Math Writing](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Advice#mathematical-writing)
+   > [Math Writing](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Advice#advice-for-mathematical-writing)
 
-   > [ML Paper Writing](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Advice#machine-learning-paper-writing)
+   > [ML Paper Writing](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Advice#advice-for-machine-learning-paper-writing)
 
    > [Presentation](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Advice#advice-for-presentation)
+
+   > [Networking](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Advice#advice-for-conference-and-networking)
+
+
+
 
 * [Server](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Servers)
 
