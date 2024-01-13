@@ -59,7 +59,7 @@ This is a quick checklist in terms of content, writing, and formatting before su
   - Use simple sentences with fewer compounds/clauses
   - Avoid long sentences with complex logic 
   - Remove orphans in a paragraph (a lone word/few words at the last line of a paragraph)
-  - Improve your writing using [Advice for Math Writing](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Advice#advice-for-mathematical-writing)
+  - Improve your writing using [Notes for Writing](https://www.cs.ubc.ca/~schmidtm/Courses/Notes/writing.pdf)
 - **Math**
   - Use ``amsthm`` package for defining theorem environments
   - Use macros to simplify the mathematical writing. Refer to [ICLR template](https://github.com/ICLR/Master-Template/tree/master/iclr2021) ``math_commands.tex`` for examples.
