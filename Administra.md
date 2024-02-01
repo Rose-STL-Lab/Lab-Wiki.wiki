@@ -11,6 +11,14 @@ Admin Email: <roseyu-admin@ucsd.edu>
 - Email admin with equipment specs and purchase page
 - Copy Rose on the email for awareness
 
+## Hosting Visitors
+- Coordinate with the visitor to identify the day and time of their visit 
+- Make a meeting schedule for their visit and share it with the group. See an [example schedule](https://docs.google.com/spreadsheets/d/1JTAqyRFuMDG-GLPJtuR2nyGNIuDNynlC4bS-pX4vqNY/edit?usp=sharing)
+- Collect RSVP information if the meeting schedule includes lunch or dinner 
+- Request a title/abstract/biosketch if the visitor is giving a talk
+- Book a conference room by emailing cse-rooms@ucsd.edu 
+- Create a Google calendar invite for the talk with a hybrid option
+
 ## Reading Group Organizing
 - Send out a Doodle to figure out the reading group time 
 - Send a Google doc to gather paper suggestions
