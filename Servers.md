@@ -1,5 +1,6 @@
-## [CloudBank](https://www.cloudbank.org/) (Recommended for Summer 2023)
-- Contact Rose to request an account
+## [CloudBank](https://www.cloudbank.org/) (Recommended for Summer Interns)
+- Contact Rose to request an account with your UCSD email
+- Logging to CloudBank with the UCSD account 
 - Recommended machine to spend credit on: A100-Azure or A10-AWS
 - Speed of GPU:
   - A10 is about 1.8x speed of 2080Ti
@@ -7,6 +8,8 @@
   - V100 is about 1.34x.
   - T4, P4, K80, P100 are all < 0.5x and could not be recommended
 - You may freely request 4xA10 or 1xA100, depending on their ML workloads. Before the deadline / ready for batch running, You may request 4xA100. 
+- [AWS](https://federation-proxy.cloudbank.org/aws)
+- [GCP](https://federation-proxy.cloudbank.org/gcp) 
 
 ## Access UCSD CSE Shared server
 - Fill the [Google form](https://forms.gle/CmyDHJAwnJXw83799) to request an account
