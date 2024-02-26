@@ -66,6 +66,8 @@ Host github.com
 - Contact Rose for namespace
 - Image with useful development packages (e.g. PyTorch, Tensorflow, Numpy, etc):
     * `image: gitlab-registry.nrp-nautilus.io/r2zheng/torch-tf`
+- Recommended way to use Nautilus is via the [Toolbox](https://github.com/Rose-STL-Lab/Zihao-s-Toolbox)
+    * Instead of creating pod config and build image manually, let the Toolbox automate the creation of environment and batch running experiments for you.
 
 ### How to Nautilus?
 - Student contributed [doc](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/how-to-nautilus): Common bugs, persistent storage, useful links, debugging tips. Please add if you figured something out!
