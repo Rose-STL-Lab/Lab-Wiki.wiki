@@ -16,8 +16,10 @@ Admin Email: <roseyu-admin@ucsd.edu>
 - Make a meeting schedule for their visit and share it with the group. See an [example schedule](https://docs.google.com/spreadsheets/d/1JTAqyRFuMDG-GLPJtuR2nyGNIuDNynlC4bS-pX4vqNY/edit?usp=sharing)
 - Collect RSVP information if the meeting schedule includes lunch or dinner 
 - Request a title/abstract/biosketch if the visitor is giving a talk
+- Send a talk announcement on Slack and via group email (roselab-g@ucsd.edu)
 - Book a conference room by emailing cse-rooms@ucsd.edu 
 - Create a Google calendar invite for the talk with a hybrid option
+- Send meeting reminders at least 1 day before the visit 
 
 ## Reading Group Organizing
 - Send out a Doodle to figure out the reading group time 
