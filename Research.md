@@ -1,6 +1,7 @@
 ## Research Taste
 - [You and Your Research](http://www.cs.virginia.edu/~robins/YouAndYourResearch.html)
 - [Demystifying Good Research](https://bigaidream.gitbooks.io/tech-blog/content/2014/de-mystifying-good-research.html)
+- [How to Do Great Research](https://greatresearch.org/)
 - [Group Discussion: What is good research](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/What-is-good-research)
 
 ## Research Template
