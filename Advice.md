@@ -19,6 +19,7 @@ in Research/Academia](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.
 
 ## Advice for graduating Ph.D. in CS
 - [Tips for Computer Science Faculty Application](https://yisongyue.medium.com/checklist-of-tips-for-computer-science-faculty-applications-9fd2480649cc)
+- [Latex template for CV](https://www.latextemplates.com/cat/curricula-vitae)
 
 ## Advice for Mathematical writing
 - [Mathematical Writing](http://jmlr.csail.mit.edu/reviewing-papers/knuth_mathematical_writing.pdf)
