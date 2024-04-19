@@ -79,6 +79,10 @@ Host github.com
 - Create an account following the instruction sent to your email 
 - Log in to [IRIS](https://iris.nersc.gov/login) to manage your programs
 
+### How to NERSC?
+
+See this set of docs and scripts and tips that are useful for using NERSC: [https://github.com/Rose-STL-Lab/salva-docs-and-utils/tree/main/servers/nersc](https://github.com/Rose-STL-Lab/salva-docs-and-utils/tree/main/servers/nersc)
+
 ## Access SDSC 
 - Create an account with [XSEDE](https://portal.xsede.org/user-guides)
 - Specify roseyu as your faculty sponsor
