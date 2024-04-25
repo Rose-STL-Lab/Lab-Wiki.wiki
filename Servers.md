@@ -11,6 +11,13 @@
 - [AWS](https://federation-proxy.cloudbank.org/aws)
 - [GCP](https://federation-proxy.cloudbank.org/gcp) 
 
+## UCSD Nautilus Clusters [Preferred]
+- Create an account with [Nautilus](https://portal.nrp-nautilus.io/)
+- Use your AD account if you are currently a UCSD student
+- Specify roseyu as your faculty sponsor
+- Contact Rose for namespace
+- [Guide to UCSD Nautilus](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Guide-to-UCSD-Nautilus)
+
 ## UCSD CSE Shared server
 - Fill the [Google form](https://forms.gle/CmyDHJAwnJXw83799) to request an account
 - Contact Zihao Zhou or CSE-Help for technical help
@@ -21,14 +28,6 @@
 - Fill the [Google form](https://docs.google.com/forms/d/e/1FAIpQLSdKIzsrn1DulFZEW8esUrMVuYtKyMMxax1foBDrDM7OqMb58A/viewform?usp=pp_url) to request an account
 - See https://roselab1.ucsd.edu/ for navigation
 - See https://rose-stl-lab.github.io/ for documentation
-
-
-## UCSD Nautilus Clusters [Preferred]
-- Create an account with [Nautilus](https://portal.nrp-nautilus.io/)
-- Use your AD account if you are currently a UCSD student
-- Specify roseyu as your faculty sponsor
-- Contact Rose for namespace
-- [Guide to UCSD Nautilus](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Guide-to-UCSD-Nautilus)
 
 ## Access [NERSC](https://www.nersc.gov/) 
 - Ask Rose for access to Lawrence Berkeley National Lab facilities
