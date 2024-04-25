@@ -28,7 +28,7 @@
 - Use your AD account if you are currently a UCSD student
 - Specify roseyu as your faculty sponsor
 - Contact Rose for namespace
-- [Guide to UCSD Nautilus] 
+- [Guide to UCSD Nautilus](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Guide-to-UCSD-Nautilus)
 
 ## Access [NERSC](https://www.nersc.gov/) 
 - Ask Rose for access to Lawrence Berkeley National Lab facilities
