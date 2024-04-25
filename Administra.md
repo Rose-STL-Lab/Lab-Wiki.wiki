@@ -36,6 +36,7 @@ Admin Email: <roseyu-admin@ucsd.edu>
 - Send Rose for signature
 - The maximum travel budget is $1500 for domestic travel and $3000 for international travel
 - Keep all the itemized receipts (showing tax, name, travel dates, payment method, class, etc)
+- [Fly America Act](https://www.gsa.gov/policy-regulations/policy/travel-management-policy-overview/fly-america-act) requires the use of U.S. carriers for travel 
 
 ## Recommendation Letter
 - Email Rose <roseyu@ucsd.edu> to get approval 
