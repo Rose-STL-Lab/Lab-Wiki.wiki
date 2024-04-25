@@ -1,5 +1,10 @@
 # How to nautilus
+
+## Recommended Start
+- Zihao's [Toolbox](https://github.com/Rose-STL-Lab/Zihao-s-Toolbox)
+    * Instead of creating pod config and build image manually, let the Toolbox automate the creation of environment and batch running experiments for you.
 ​
+## Official Tutorial
 A quick (but maybe not optimal?) way to get started on nautilus. do these first.
 
 * [Quick start](https://ucsd-prp.gitlab.io/userdocs/start/quickstart/)
