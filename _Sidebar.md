@@ -35,6 +35,10 @@
 
 
 * [Server](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Servers)
+   > [UCSD CSE Shared Server](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Servers#access-ucsd-cse-shared-server)
+   > [UCSD RoseLab Server](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Servers#access-ucsd-roselab-server)
+   > [UCSD Nautilus Clusters](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Servers#access-ucsd-nautilus-clusters-preferred)
+   > [NERSC](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Servers#access-nersc) 
 
 * [Administra](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Administra)
 
