@@ -43,7 +43,7 @@ Our group uses several channels of communication. You are expected to participat
 
 If you have papers accepted to top conferences or are invited to present at a seminar, these travel expenses should be coordinated via the PI. Please refer to [Administra](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Administra) for the reimbursement procedure.
 
-By university policy, students and postdocs have 4 weeks of vacation per year.
+By university policy, students and postdocs have 15 calendar days of vacation per year.
 
 Travel dates for vacation and non-vacation remote work must be approved by Rose. These requests should be made via email at least _one month_ before any planned travel.
 
