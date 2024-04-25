@@ -11,53 +11,17 @@
 - [AWS](https://federation-proxy.cloudbank.org/aws)
 - [GCP](https://federation-proxy.cloudbank.org/gcp) 
 
-## Access UCSD CSE Shared server
+## UCSD CSE Shared server
 - Fill the [Google form](https://forms.gle/CmyDHJAwnJXw83799) to request an account
 - Contact Zihao Zhou or CSE-Help for technical help
 - Monitor usage at https://[north/south/west/east].ucsd.edu/grafana
+- How to [connect to CSE Shared Server]
 
-## Access UCSD RoseLab Server
+## UCSD RoseLab Server
 - Fill the [Google form](https://docs.google.com/forms/d/e/1FAIpQLSdKIzsrn1DulFZEW8esUrMVuYtKyMMxax1foBDrDM7OqMb58A/viewform?usp=pp_url) to request an account
 - See https://roselab1.ucsd.edu/ for navigation
 - See https://rose-stl-lab.github.io/ for documentation
 
-## Connectivity to UCSD CSE server
-- UCSD CSE server is accessible under UCSD intranet
-- You may connect the server in three ways:
-  1. First `ssh ubuntu@roselab1.ucsd.edu -p 10000` and then ssh to the server; See Slack-server for the private key
-  2. Connect to UCSD VPN; See [here](https://blink.ucsd.edu/technology/network/connections/off-campus/VPN/) for the instruction
-  3. Connect the [VMess](https://github.com/XTLS/Xray-core) proxy; See Slack-server for the link
-- The server is restricted to access a few domains, excluding github.com and docker.io
-
-- To connect to Github or other outside sites on the shared servers:
-1. Add to your shell start-up script (enable http(s) proxy)
-
-```
-export http_proxy='http://localhost:1080/'
-export https_proxy='http://localhost:1080/'
-```
-
-2. Setup in git global settings
-
-```
-git config --global http.proxy 127.0.0.1:1080
-git config --global https.proxy 127.0.0.1:1080 
-```
-
-3. Add a line to `~/.ssh/config` (enable ssl proxy)
-
-```
-Host github.com
-  ...
- ProxyCommand nc -X connect -x 127.0.0.1:1080 %h %p
-```
-
-4. In Jupyter notebook, use magic command
-
-```
-%env http_proxy http://localhost:1080/
-%env https_proxy https://localhost:1080/
-```
 
 ## Access UCSD Nautilus Clusters [Preferred]
 - Create an account with [Nautilus](https://portal.nrp-nautilus.io/)
