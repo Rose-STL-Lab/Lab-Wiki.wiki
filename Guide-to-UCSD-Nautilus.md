@@ -5,7 +5,7 @@
 Instead of creating pod config and build image manually, let the Toolbox automate the creation of environment and batch running experiments for you.
 - Zihao's [Toolbox](https://github.com/Rose-STL-Lab/Zihao-s-Toolbox)
 
-- Peter's [Image](image:gitlab-registry.nrp-nautilus.io/r2zheng/torch-tf) with useful development packages (e.g. PyTorch, Tensorflow, Numpy, etc)
+- Peter's [Image]`image:gitlab-registry.nrp-nautilus.io/r2zheng/torch-tf` with useful development packages (e.g. PyTorch, Tensorflow, Numpy, etc)
  
 ## Official Tutorial
 A quick (but maybe not optimal?) way to get started on nautilus. do these first.
