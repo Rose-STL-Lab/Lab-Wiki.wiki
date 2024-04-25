@@ -15,7 +15,7 @@
 - Fill the [Google form](https://forms.gle/CmyDHJAwnJXw83799) to request an account
 - Contact Zihao Zhou or CSE-Help for technical help
 - Monitor usage at https://[north/south/west/east].ucsd.edu/grafana
-- [Guided to CSE Shared Server](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Guide-to-UCSD-CSE-Shared-Server)
+- [Guide to CSE Shared Server](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Guide-to-UCSD-CSE-Shared-Server)
 
 ## UCSD RoseLab Server
 - Fill the [Google form](https://docs.google.com/forms/d/e/1FAIpQLSdKIzsrn1DulFZEW8esUrMVuYtKyMMxax1foBDrDM7OqMb58A/viewform?usp=pp_url) to request an account
