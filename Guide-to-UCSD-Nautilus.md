@@ -1,7 +1,8 @@
 # How to nautilus
 
-Instead of creating pod config and build image manually, let the Toolbox automate the creation of environment and batch running experiments for you.
+
 ## Recommended Start
+Instead of creating pod config and build image manually, let the Toolbox automate the creation of environment and batch running experiments for you.
 - Zihao's [Toolbox](https://github.com/Rose-STL-Lab/Zihao-s-Toolbox)
  
 ​
