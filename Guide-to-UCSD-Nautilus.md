@@ -15,6 +15,14 @@ A quick (but maybe not optimal?) way to get started on nautilus. do these first.
 * [ML/Jupyter pod tutorial](https://ucsd-prp.gitlab.io/userdocs/development/jupyterhub/) 
 * [Very responsive IT support](https://element.nrp-nautilus.io/#/room/#general:matrix.nrp-nautilus.io)
 
+## Data Transfer
+We recommend using S3 to transfer data to Nautilus, see
+   [Nautilus data transfer using S3](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Data-transfer-using-s3-(Nautilus)) 
+
+## Performance Monitoring 
+
+Use the [Dashboard](https://grafana.nrp-nautilus.io/d/dRG9q0Ymz/k8s-compute-resources-namespace-gpus?orgId=1&refresh=30s&var-namespace=spatiotemporal-decision-making) to monitor compute resources and memory use. 
+
 ## Nautilus Learning Curve Notes:
 * Pods running with Jupiter notebook are destroyed in 6 hrs
 * Data and code dependencies can be saved in a docker image
@@ -90,10 +98,8 @@ spec:
 ​
 And then you can open a pod (like in the documentation page) to move stuff in, and attach it to your job/pods. I found copying, moving, or deleting files in the volume to be quite slow, so I'd say do your processing before moving them into the volume. 
 
-
-
-
 -- 07/27/2021 sophiasun@eng.ucsd.edu 
+
 
 ## SHM Pytorch Issue
 There is a chance that there can be shared memory limit issues with Pytorch when data sizes are large. To avoid this, point the `/dev/shm` volume to the memory. Below is a part of a dummy `.yaml` file. Add the lines at proper places in your file.
