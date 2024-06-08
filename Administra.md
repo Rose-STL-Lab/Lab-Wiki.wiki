@@ -1,6 +1,6 @@
 **Lab Admin**: Stefani Hopkins <sthopkins@ucsd.edu>
 
-**Fund Manager**: Tom Bernal <tebernal@ucsd.edu>
+**Fund Manager**: Thomas Bernal <tebernal@ucsd.edu>
 
 **Admin Email**: <roseyu-admin@ucsd.edu>
 
