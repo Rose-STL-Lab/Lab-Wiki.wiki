@@ -33,13 +33,14 @@
 - Send the registration page to the admin
 - Admin will pay for the registration or you can request reimbursement afterward
 
-## Conference Travel
-- Read the [PhD Student Guide to Travel Reimbursement](https://urldefense.com/v3/__https://docs.google.com/document/d/1YRw-gq-UjOUr4VK1Qq1eijM-n_VlJ9s4erScioTq5-E/edit*heading=h.j2pz7kl7l4g9__;Iw!!Mih3wA!Cl08uSOhhJ3o0Ca1tMOFe-iFTSpoUrVz5d_YsRgA52XBrJCzfI7kounJfWgJDX6uhfAquzcbGUIQVqi1CdXXYVFz7qaEHxSnLpQ$)
+## Conference Participation
+- Read the [PhD Student Guide to Travel Reimbursement](https://urldefense.com/v3/__https://docs.google.com/document/d/1YRw-gq-UjOUr4VK1Qq1eijM-n_VlJ9s4erScioTq5-E/edit*heading=h.j2pz7kl7l4g9__;Iw!!Mih3wA!Cl08uSOhhJ3o0Ca1tMOFe-iFTSpoUrVz5d_YsRgA52XBrJCzfI7kounJfWgJDX6uhfAquzcbGUIQVqi1CdXXYVFz7qaEHxSnLpQ$) for reimbursement protocol
 - Fill out the [Travel Request Form](https://www.docusign.net/Member/PowerFormSigning.aspx?PowerFormId=526ed0be-eb10-40c8-a400-6a3b0a5b4a10&env=na1&acct=6371e373-11ff-4359-aa24-bf2ccbddc944&v=2) 
-- Select Thomas Bernal for financial unit approver
+- > Select Thomas Bernal for financial unit approver
 - The maximum travel budget is $1500 for domestic travel and $3000 for international travel
 - Keep all the itemized receipts (showing tax, name, travel dates, payment method, class, etc)
-- [Fly America Act](https://www.gsa.gov/policy-regulations/policy/travel-management-policy-overview/fly-america-act) requires the use of U.S. carriers for travel 
+- > [Fly America Act](https://www.gsa.gov/policy-regulations/policy/travel-management-policy-overview/fly-america-act) requires the use of U.S. carriers for travel 
+- Read [Advice for Conference](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Advice#advice-for-conference-and-networking) to prepare your conference travel
 
 ## Recommendation Letter
 - Email Rose <roseyu@ucsd.edu> to get approval 
