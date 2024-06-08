@@ -17,6 +17,9 @@ This is a quick checklist in terms of content, writing, and formatting before su
   - Specify the dimensions of the variables (scalar, vector, matrix or tensor), for example, $X\in \mathbb{R}^{N\times D}$.
   - Check the correctness of the proofs, ask your peers to double-check  
   - Simplify notations and avoid introducing unnecessary symbols/equations
+- **Grammar**
+  - Overleaf integrates [Writefull](https://www.overleaf.com/learn/how-to/Writefull_integration) to suggest possible error.
+  - Use automatic tools such as [GPT](https://chatgpt.com/) or [Grammarly](https://www.grammarly.com/) to correct writing errors. 
 - **Figures/Tables**
   - Refer to [Paper Visualization Code](https://colab.research.google.com/drive/1ZmIhLVfxbj6ATIBg97RBJhFNs-6QWrik#scrollTo=G9OXgSZTPBoQ) for examples of better figures
   - Use [Matplotlib Figure Guide](https://github.com/jbmouret/matplotlib_for_papers) for creating publication quality figures
