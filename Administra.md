@@ -40,7 +40,7 @@
 - The maximum travel budget is $1500 for domestic travel and $3000 for international travel
 - Keep all the itemized receipts (showing tax, name, travel dates, payment method, class, etc)
 - > [Fly America Act](https://www.gsa.gov/policy-regulations/policy/travel-management-policy-overview/fly-america-act) requires the use of U.S. carriers for travel 
-- Read [Advice for Conference](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Advice#advice-for-conference-and-networking) to prepare your conference travel
+- Read [Advice for Conference](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Advice#advice-for-conference-and-networking) to prepare for your conference travel
 
 ## Recommendation Letter
 - Email Rose <roseyu@ucsd.edu> to get approval 
