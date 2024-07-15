@@ -53,7 +53,7 @@ You are expected to communicate your research progress and challenges to Rose an
 * What bottlenecks have you encountered last week
 * What are your plans for research next week
 
-Followed by detailed experimental findings and difficulties, possible hypothesis and suggested solutions. If you have figures or tables that you have collected from your research, that would be plus! Always put the latest updates on the top (so that we do not need to scroll all the way to the bottom of the presentation).
+Followed by detailed experimental findings and difficulties, possible hypothesis and suggested solutions. If you have figures or tables that you have collected from your research, that would be plus! Always put the latest updates on the top (so that we do not need to scroll all the way to the bottom of the presentation). Rose and the research project team can make comments on your presentation. This would make the research discussion meetings more efficient. 
 
 ## Individual Meeting
 
