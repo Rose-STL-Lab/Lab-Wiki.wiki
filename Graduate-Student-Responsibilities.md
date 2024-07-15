@@ -10,9 +10,10 @@ Grad students have a complex range of responsibilities to manage. Learning to de
 
 * **Focus on your Research**: Your research is _the most important part_ of your grad school experience. It should be your main priority, and you should approach it with the seriousness and professionalism you would a full-time job. Please refer to [Advice](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Advice) on the wiki page for various advice on research, presentation, and career development.
 
+* **Develop a Research Plan**: In consultation with your advisor, you should come up with a long-term plan for your research, with clearly defined milestones and goals. Each week, you should have a short-term plan for exactly what to work on to move towards those goals. Each year, the department sends out 
 
-* **Develop a Research Plan**: In consultation with your advisor, you should come up with a long-term plan for your research, with clearly defined milestones and goals. Each week, you should have a short-term plan for exactly what to work on to move towards those goals.
+* **Produce Reusable Data / Software**: In our group, we believe strongly that research is more than just papers. You are expected to share the outputs of your research (data and software) in a way that makes them reusable by the rest of the group and the rest of the field. Ensuring reproducibility of the research is of critical importance. You should take it very seriously. Please follow our [Code Review](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Advice#policy-for-code-review) process to publish your data and code. 
 
-* **Produce Reusable Data / Software**: In our group, we believe strongly that research is more than just papers. You are expected to share the outputs of your research (data and software) in a way that makes them reusable by the rest of the group and the rest of the field.
+* **Publicize Your research**: You are encouraged to publicize your research after it has been published. You can promote your work through social media, technical talks, blog posts and other platforms. Please check in with Rose before you accept an invitation to give a talk. You are encouraged to write a blog post about your published papers on [UCSD Machine Learning Blog](https://ucsdml.github.io/).
 
 * **Ask Questions**! If something is unclear to you–either a science question or a procedural/administrative issue–it is your responsibility to speak up.
