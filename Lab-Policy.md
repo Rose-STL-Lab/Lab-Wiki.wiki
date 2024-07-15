@@ -55,7 +55,7 @@ You are expected to communicate your research progress and challenges to Rose an
 
 Followed by detailed experimental findings and difficulties, possible hypothesis and suggested solutions. If you have figures or tables that you have collected from your research, that would be plus! Always put the latest updates on the top (so that we do not need to scroll all the way to the bottom of the presentation). Rose and the research project team can make comments on your presentation. This would make the research discussion meetings more efficient. 
 
-Once your research has started to take shape with preliminary results, you are welcome to use the research project template to formalize your findings. 
+Once your research has started to take shape with preliminary results, you are welcome to use the [research paper template](https://www.overleaf.com/read/mrtfwsrtfbjv#e24db9) to formalize your findings. 
 
 ## Individual Meeting
 
