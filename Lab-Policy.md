@@ -20,13 +20,27 @@ Please note that this document is not a substitute for university rules and regu
 
 ## Research 
 
+### Principles 
+
 * **Meet the program requirement**: you will determine the requirements for your individual graduate program and are responsible for ensuring that you are complying with requirements towards a degree. As you progress, I am happy to work with you to select courses and activities that will best prepare you for your next career stage.
 
 * **Become independent**: to become a successful scientist, you eventually need to perform research _independently_. Independence means being able to perform tasks on your own, while keeping in mind that resources are available to you if you get stuck or need new directions.
 
 * **Accept Constructive Criticism**: The feedback from Rose, colleagues, committee members, and course instructors is intended to improve your work. We all must learn from each other and be patient with our experience levels.
 
-## Computational Equipments 
+
+### Research Updates
+You are expected to communicate your research progress and challenges to Rose and other members of the research projects regularly. The recommended platform is Google slides. Please create one presentation for your project and share edit access with the team. You can present your updates every week _before Monday_ starting with the date and the summary:
+* What have you achieved in the past week
+* What bottlenecks have you encountered last week
+* What are your plans for research next week
+
+Followed by detailed experimental findings and difficulties, possible hypothesis and suggested solutions. If you have figures or tables that you have collected from your research, that would be plus! Always put the latest updates on the top (so that we do not need to scroll all the way to the bottom of the presentation). Rose and the research project team can make comments on your presentation. This would make the research discussion meetings more efficient. 
+
+Once your research has started to take shape with preliminary results, you are welcome to use the [research paper template](https://www.overleaf.com/read/mrtfwsrtfbjv#e24db9) to formalize your findings. 
+
+
+### Computational Equipments 
 Our group has access to various high-performance computing allocations and computing clusters. Please refer to [Servers](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Servers) for more details of using these resources. Ph.D. students and postdocs can also request the purchase of laptops, monitors and write pads. Please follow the reimbursement procedure detailed in [Administra](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Administra).
 
 ## Communication
@@ -47,15 +61,6 @@ By university policy, students and postdocs have 15 calendar days of vacation pe
 
 Travel dates for vacation and non-vacation remote work must be approved by Rose. These requests should be made via email at least _one month_ before any planned travel.
 
-## Research Updates
-You are expected to communicate your research progress and challenges to Rose and other members of the research projects regularly. The recommended platform is Google slides. Please create one presentation for your project and share edit access with the team. You can present your updates every week _before Monday_ starting with the date and the summary:
-* What have you achieved in the past week
-* What bottlenecks have you encountered last week
-* What are your plans for research next week
-
-Followed by detailed experimental findings and difficulties, possible hypothesis and suggested solutions. If you have figures or tables that you have collected from your research, that would be plus! Always put the latest updates on the top (so that we do not need to scroll all the way to the bottom of the presentation). Rose and the research project team can make comments on your presentation. This would make the research discussion meetings more efficient. 
-
-Once your research has started to take shape with preliminary results, you are welcome to use the [research paper template](https://www.overleaf.com/read/mrtfwsrtfbjv#e24db9) to formalize your findings. 
 
 ## Meetings
 
