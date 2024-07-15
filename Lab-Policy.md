@@ -48,11 +48,12 @@ By university policy, students and postdocs have 15 calendar days of vacation pe
 Travel dates for vacation and non-vacation remote work must be approved by Rose. These requests should be made via email at least _one month_ before any planned travel.
 
 ## Research Updates
-You are expected to communicate your research progress and challenges to Rose and other members of the research projects regularly. The recommended platforms of updates is Google slides. Please create one presentation for your project and share edit access. You can present your updates every week _before Monday _ with the date and the summary:
+You are expected to communicate your research progress and challenges to Rose and other members of the research projects regularly. The recommended platform is Google slides. Please create one presentation for your project and share edit access with the team. You can present your updates every week _before Monday _ starting with the date and the summary:
 * What have you achieved in the past week
 * What bottlenecks have you encountered last week
 * What are your plans for research next week
-Followed by detailed experimental findings and difficulties, possible hypothesis and suggested solutions. Always put the latest updates on the top (so that we do not need to scroll all the way to the bottom of the presentation).
+
+Followed by detailed experimental findings and difficulties, possible hypothesis and suggested solutions. If you have figures or tables that you have collected from your research, that would be plus! Always put the latest updates on the top (so that we do not need to scroll all the way to the bottom of the presentation).
 
 ## Individual Meeting
 
