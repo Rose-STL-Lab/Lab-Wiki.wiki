@@ -47,9 +47,12 @@ By university policy, students and postdocs have 15 calendar days of vacation pe
 
 Travel dates for vacation and non-vacation remote work must be approved by Rose. These requests should be made via email at least _one month_ before any planned travel.
 
+## Research Updates
+You are expected to communicate your research progress and challenges to Rose regularly. 
+
 ## Individual Meeting
 
-You are expected to communicate your research progress and challenges to Rose regularly. Depending on your preference, you can either meet with Rose on a weekly basis or set up impromptu meetings. You can book an appointment with Rose with her bookable [Google calendar](https://calendar.app.google/EJzhJBntHBbnrLtj8). The calendar will send you an invitation automatically with a zoom link. 
+Depending on your preference, you can either meet with Rose on a weekly basis or set up impromptu meetings. You can book an appointment with Rose with her bookable [Google calendar](https://calendar.app.google/EJzhJBntHBbnrLtj8). The calendar will send you an invitation automatically with a zoom link. In the individual meeting, we can discuss and brainstorm about research. We can also discuss any questions or concerns that you have as a member of the group. When schedule a meeting, pls give Rose a heads-up of your meeting agenda. 
 
 ## Group Meeting
 
