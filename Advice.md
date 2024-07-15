@@ -35,6 +35,8 @@ in Research/Academia](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.
 - [How to ML Rebuttal](https://docs.google.com/document/d/1cdEypaZXnJ10IckV49iBXEl27gCFnwEhQfLr680Fv18/)
 - [Paper figure visualization code](https://colab.research.google.com/drive/1ZmIhLVfxbj6ATIBg97RBJhFNs-6QWrik#scrollTo=G9OXgSZTPBoQ)
 - [Submitting and formatting a paper for ArXiv from Overleaf](https://docs.google.com/document/d/1yj_JsHs2bfgMMWeIVNKDRKHpnLnkgKEGksMwdCfMD1k/edit?usp=sharing)
+
+## Policy for Code Review 
 - [Camera ready code review process](https://github.com/Rose-STL-Lab/sample_repo)
 
 ## Advice for Presentation
