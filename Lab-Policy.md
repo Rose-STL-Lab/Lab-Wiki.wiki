@@ -37,7 +37,7 @@ Our group uses several channels of communication. You are expected to participat
 
 * **Email** is an unavoidable part of the modern world. All important official correspondence will happen through email. Check it regularly.
 
-* **Github** is where we store and discuss all things software-related. Everyone should have a github account.
+* **Github** is where we store and discuss all things software-related. Everyone should have a Github account.
 
 ## Travel/Vacation
 
@@ -53,7 +53,7 @@ You are expected to communicate your research progress and challenges to Rose re
 
 ## Group Meeting
 
-Group meetings are held every week. The time may change to accommodate the changing schedules of group members. Group members are expected to prepare a one-pager presentation detailing 
+Group meetings are held every week during school years. The time may change to accommodate the changing schedules of group members. Group members are expected to prepare a one-pager presentation detailing 
 * What have you achieved in the past week
 * What bottlenecks have you encountered last week
 * What are your plans for research next week
