@@ -57,11 +57,12 @@ Followed by detailed experimental findings and difficulties, possible hypothesis
 
 Once your research has started to take shape with preliminary results, you are welcome to use the [research paper template](https://www.overleaf.com/read/mrtfwsrtfbjv#e24db9) to formalize your findings. 
 
-## Individual Meeting
+## Meetings
 
+### Individual Meeting
 Depending on your preference, you can either meet with Rose on a weekly basis or set up impromptu meetings. You can book an appointment with Rose with her bookable [Google calendar](https://calendar.app.google/EJzhJBntHBbnrLtj8). The calendar will send you an invitation automatically with a zoom link. In the individual meeting, we can discuss and brainstorm about research. We can also discuss any questions or concerns that you have as a member of the group. When schedule a meeting, pls give Rose a heads-up of your meeting agenda. 
 
-## Group Meeting
+### Group Meeting
 
 Group meetings are held every week during school years. The time may change to accommodate the changing schedules of group members. Group members are expected to prepare a one-pager presentation detailing 
 * What have you achieved in the past week
