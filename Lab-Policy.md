@@ -28,7 +28,16 @@ Please note that this document is not a substitute for university rules and regu
 
 * **Accept Constructive Criticism**: The feedback from Rose, colleagues, committee members, and course instructors is intended to improve your work. We all must learn from each other and be patient with our experience levels.
 
+### Research Topics
+Finding a good research topic is half way to a successful research project. A great researcher has a good taste for what topics are worth working on. Please read [research taste](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Research#research-taste) section to begin developing your research taste. You are encouraged to explore diverse research topics within the scope of the lab research projects. Here are a few possible ways to find a research topic
 
+* Join an active research project in the lab and identify challenges 
+* Learn about the latest development in machine learning and identify your interests
+* Follow your passion and leverage your strength
+* Discuss with Rose, lab members and other colleagues 
+
+Once you have identified a list of potential research topics, prepare a research proposal following the [research proposal](https://docs.google.com/document/d/18JL77YFr9bIIW5oNc6piONCpdnTeqNLaGU3IVRjmoAI/edit?usp=sharing) template. Share this proposal with Rose
+and your potential team members. Iterate on your ideas and polish the proposal before diving right into it! 
 ### Research Updates
 You are expected to communicate your research progress and challenges to Rose and other members of the research projects regularly. The recommended platform is Google slides. Please create one presentation for your project and share edit access with the team. You can present your updates every week _before Monday_ starting with the date and the summary:
 * What have you achieved in the past week
