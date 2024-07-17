@@ -36,7 +36,7 @@ Finding a good research topic is half way to a successful research project. A gr
 * Follow your passion and leverage your strength
 * Discuss with Rose, lab members and other colleagues 
 
-Once you have identified a list of potential research topics, prepare a research proposal following the [research proposal](https://docs.google.com/document/d/18JL77YFr9bIIW5oNc6piONCpdnTeqNLaGU3IVRjmoAI/edit?usp=sharing) template. Share this proposal with Rose
+Once you have identified a list of potential research topics, prepare a research proposal following the [research proposal template](https://docs.google.com/document/d/18JL77YFr9bIIW5oNc6piONCpdnTeqNLaGU3IVRjmoAI/edit?usp=sharing). Share this proposal with Rose
 and your potential team members. Iterate on your ideas and polish the proposal before diving right into it! 
 ### Research Updates
 You are expected to communicate your research progress and challenges to Rose and other members of the research projects regularly. The recommended platform is Google slides. Please create one presentation for your project and share edit access with the team. You can present your updates every week _before Monday_ starting with the date and the summary:
