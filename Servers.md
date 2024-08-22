@@ -1,15 +1,15 @@
 ## [CloudBank](https://www.cloudbank.org/) (Recommended for Summer Interns)
-- Contact Rose to request an account with your UCSD email
-- Logging to CloudBank with the UCSD account 
-- Recommended machine to spend credit on: A100-Azure or A10-AWS
-- Speed of GPU:
-  - A10 is about 1.8x speed of 2080Ti
-  - A100 is about 4.7x.
-  - V100 is about 1.34x.
-  - T4, P4, K80, P100 are all < 0.5x and could not be recommended
-- You may freely request 4xA10 or 1xA100, depending on their ML workloads. Before the deadline / ready for batch running, You may request 4xA100. 
-- [AWS](https://federation-proxy.cloudbank.org/aws)
-- [GCP](https://federation-proxy.cloudbank.org/gcp) 
+- To request an account with your UCSD email, contact [Zihao](ziz244@ucsd.edu). You will receive a billing account link (e.g., https://www.cloudbank.org/billing-account/aws-12digits).
+- Log in to CloudBank using your UCSD account and Duo authentication.
+- Find the "PUBLIC CLOUD WEB CONSOLE LOGIN" button on your CloudBank dashboard and click it to log in to your assigned AWS account.
+- The recommended machines to spend credit on are A100-Azure or A10-AWS.
+- GPU speeds:
+  - A10 is approximately 1.8 times faster than 2080Ti.
+  - A100 is approximately 4.7 times faster.
+  - V100 is approximately 1.34 times faster.
+  - T4, P4, K80, P100 are all less than 0.5 times faster and are not recommended.
+- You can freely request 4xA10 or 1xA100, depending on your ML workloads. Before the deadline or when ready for batch running, you may request 4xA100.
+- Access [AWS](https://federation-proxy.cloudbank.org/aws) or [GCP](https://federation-proxy.cloudbank.org/gcp) through CloudBank.
 
 ## UCSD Nautilus Clusters [Preferred]
 - Create an account with [Nautilus](https://portal.nrp-nautilus.io/)
