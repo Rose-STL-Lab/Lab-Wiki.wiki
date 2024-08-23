@@ -72,8 +72,10 @@ If you have papers accepted to top conferences or are invited to present at a se
 
 ### Vacation and Remote Work
 By university policy, students and postdocs have 15 calendar days of vacation per year. Please plan your vacation to avoid major conference deadlines.
-Travel dates for vacation and non-vacation remote work must be approved by Rose. These requests should be made via email at least _one month_ before any planned travel.
+Travel dates for vacation and non-vacation remote work must be approved by Rose. These requests should be made via email at least _one month_ before any planned travel. 
 
+### Group Calendar Event
+Please add your upcoming travel dates to the [Group Google calendar](https://calendar.google.com/calendar/embed?src=c_bnp64edt6316vndar0r8ehef7s%40group.calendar.google.com&ctz=America%2FLos_Angeles) so that Rose is aware of your whereabout during business hours.
 
 ## Meetings
 
