@@ -52,6 +52,7 @@ Once your research has started to take shape with preliminary results, you are w
 
 
 ### Computational Equipments 
+
 Our group has access to various high-performance computing allocations and computing clusters. Please refer to [Servers](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Servers) for more details of using these resources. Ph.D. students and postdocs can also request the purchase of laptops, monitors and write pads. Please follow the reimbursement procedure detailed in [Administra](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Administra).
 
 ## Communication
@@ -80,7 +81,7 @@ Depending on your preference, you can either meet with Rose on a weekly basis or
 
 ### Group Meeting
 
-Group meetings are held every week during school years. The time may change to accommodate the changing schedules of group members. Group members are expected to prepare a one-pager presentation detailing 
+In-person group meetings are held every week during school years. The time may change to accommodate the changing schedules of group members. Group members are expected to prepare a one-pager presentation detailing 
 * What have you achieved in the past week
 * What bottlenecks have you encountered last week
 * What are your plans for research next week
