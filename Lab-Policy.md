@@ -89,4 +89,5 @@ In-person group meetings are held every week during school years. The time may c
 * What bottlenecks have you encountered last week
 * What are your plans for research next week
 
-Everyone should attend group meeting as much as possible. If you have a conflict that prevents you from attending, let Rose know ahead of time.
+Please refer to [Research Update](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Lab-Policy#research-updates) for details.
+Everyone should attend group meeting as much as possible. If you have a last minute conflict that prevents you from attending, let Rose know ahead of time.
