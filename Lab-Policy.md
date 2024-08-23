@@ -67,10 +67,11 @@ Our group uses several channels of communication. You are expected to participat
 
 ## Travel/Vacation
 
-If you have papers accepted to top conferences or are invited to present at a seminar, these travel expenses should be coordinated via the PI. Please refer to [Administra](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Administra) for the reimbursement procedure.
+### Business Travel
+If you have papers accepted to top conferences or are invited to present at a seminar or workshop, these travel expenses are considered business expense. For international travel, pls pay attention to the visa requirement and book your travel as soon as you confirm the dates. Please refer to [Administra](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Administra) for the reimbursement policy and procedure.
 
-By university policy, students and postdocs have 15 calendar days of vacation per year.
-
+### Vacation and Remote Work
+By university policy, students and postdocs have 15 calendar days of vacation per year. Please plan your vacation to avoid major conference deadlines.
 Travel dates for vacation and non-vacation remote work must be approved by Rose. These requests should be made via email at least _one month_ before any planned travel.
 
 
