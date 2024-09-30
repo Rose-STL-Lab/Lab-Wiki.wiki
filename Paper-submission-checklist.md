@@ -25,6 +25,9 @@ This is a quick checklist in terms of content, writing, and formatting before su
   - Use [Matplotlib Figure Guide](https://github.com/jbmouret/matplotlib_for_papers) for creating publication quality figures
   - Add a detailed caption for all figures and tables, explain the content and the conclusion  
   - Make sure all figures and tables are self-explanatory (readers can understand the figure without referring to the text)
+- **Supplemental Material**
+  - Make sure your submitted codebase is anonymized, containing no direct reference to nautilus, roselab or other servers, no names of authors and no credentials
+  - Refer to [toolkit](https://gist.github.com/ZihaoZhou/6698b145d10c3c156490288eda33db7f) for automated checking of git repo
 
 ## Writing
 - **Introduction**
