@@ -32,6 +32,7 @@
 ## Access [NERSC](https://www.nersc.gov/) 
 - Ask Rose for access to Lawrence Berkeley National Lab facilities
 - Create a new user account following the [instruction](https://docs.nersc.gov/accounts/#how-to-get-a-new-user-account-in-an-existing-projectrepository)
+
 -> Select Project m3504 (for Climate) or Project m3697 (for Epidemilogiy)
 - Log in to [IRIS](https://iris.nersc.gov/login) to manage your programs
 
