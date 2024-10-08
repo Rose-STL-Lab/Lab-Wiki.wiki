@@ -42,7 +42,7 @@ and your potential team members. Iterate on your ideas and polish the proposal b
 ### Research Updates
 You are expected to communicate your research progress and challenges to Rose and other members of the research projects regularly. The recommended platform is Google slides. Please create one presentation for your project and share edit access with the team. 
 
-#### Stum
+#### Stum-Based
 For stand-up meeting (stum), you can present your updates every week _before Monday_ starting with the date and the summary:
 * What have you achieved in the past week
 * What bottlenecks have you encountered last week
@@ -50,7 +50,7 @@ For stand-up meeting (stum), you can present your updates every week _before Mon
 
 Followed by detailed experimental findings and difficulties, possible hypothesis and suggested solutions. If you have figures or tables that you have collected from your research, that would be plus! 
 
-### Topic-Based
+#### Topic-Based
 For topic-based updates, you should treat it as a short presentation (20 minutes):
 * Provide a summary of your research project
 * Describe the state-of-the-art and the challenges 
