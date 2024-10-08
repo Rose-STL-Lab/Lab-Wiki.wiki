@@ -55,6 +55,11 @@ Once your research has started to take shape with preliminary results, you are w
 
 Our group has access to various high-performance computing allocations and computing clusters. Please refer to [Servers](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Servers) for more details of using these resources. Ph.D. students and postdocs can also request the purchase of laptops, monitors and write pads. Please follow the reimbursement procedure detailed in [Administra](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Administra).
 
+## Work Modality 
+
+Hybrid work modality is allowed. There is no strict requirement to work in the office except for weekly in-person group meetings.
+You can work from home or any place you prefer as long as we make progress in research!
+
 ## Communication
 
 Our group uses several channels of communication. You are expected to participate in all of them. 
