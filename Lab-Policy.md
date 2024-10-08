@@ -38,13 +38,25 @@ Finding a good research topic is half way to a successful research project. A gr
 
 Once you have identified a list of potential research topics, prepare a research proposal following the [research proposal template](https://docs.google.com/document/d/18JL77YFr9bIIW5oNc6piONCpdnTeqNLaGU3IVRjmoAI/edit?usp=sharing). Share this proposal with Rose
 and your potential team members. Iterate on your ideas and polish the proposal before diving right into it! 
+
 ### Research Updates
-You are expected to communicate your research progress and challenges to Rose and other members of the research projects regularly. The recommended platform is Google slides. Please create one presentation for your project and share edit access with the team. You can present your updates every week _before Monday_ starting with the date and the summary:
+You are expected to communicate your research progress and challenges to Rose and other members of the research projects regularly. The recommended platform is Google slides. Please create one presentation for your project and share edit access with the team. 
+
+#### Stum
+For stand-up meeting (stum), you can present your updates every week _before Monday_ starting with the date and the summary:
 * What have you achieved in the past week
 * What bottlenecks have you encountered last week
 * What are your plans for research next week
 
 Followed by detailed experimental findings and difficulties, possible hypothesis and suggested solutions. If you have figures or tables that you have collected from your research, that would be plus! 
+
+### Topic-Based
+For topic-based updates, you should treat it as a short presentation (20 minutes):
+* Provide a summary of your research project
+* Describe the state-of-the-art and the challenges 
+* Offer your solution and potential alternatives
+* Outline a roadmap with timeline and deliverables
+* Discuss questions and gather feedbacks
 
 Always put the latest updates on the top (so that we do not need to scroll all the way to the bottom of the presentation). Rose and the research project team can make comments on your presentation. This would make the research discussion meetings more efficient. 
 
@@ -89,10 +101,11 @@ Depending on your preference, you can either meet with Rose on a weekly basis or
 
 ### Group Meeting
 
-In-person group meetings are held every week during school years. The time may change to accommodate the changing schedules of group members. Group members are expected to prepare a one-pager presentation detailing 
-* What have you achieved in the past week
-* What bottlenecks have you encountered last week
-* What are your plans for research next week
+In-person group meetings are held every week during school years. The time may change to accommodate the changing schedules of group members. Group members are expected to prepare a short presentation detailing 
+* What have you achieved in the past week (month)
+* What bottlenecks have you encountered last week (month)
+* What are your plans for research next week (month)
 
-Please refer to [Research Update](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Lab-Policy#research-updates) for details.
+Due to the size of the group, we are hosting topic-based updates for project groups. Please refer to [Research Update](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Lab-Policy#research-updates) for details.
+
 Everyone should attend group meeting as much as possible. If you have a last minute conflict that prevents you from attending, let Rose know ahead of time.
