@@ -2,7 +2,7 @@ How exciting that you are interested in ML research! Here’s a structured appro
 
 ## 1. Build a Strong Foundation
 
-Learn the Basics: Familiarize yourself with fundamental concepts in ML by taking courses. I teach [Deep Learning](https://roseyu.com/#teaching) for both undergrads and graduate students. I also highly recommend the online class by Prof. Yaser Abu-Mostafa on [Learning from Data](https://work.caltech.edu/telecourse). When taking  
+**Learn the Basics:** Familiarize yourself with fundamental concepts in ML by taking courses. I teach [Deep Learning](https://roseyu.com/#teaching) for both undergrads and graduate students. I also highly recommend the online class by Prof. Yaser Abu-Mostafa on [Learning from Data](https://work.caltech.edu/telecourse). When taking  
 
 Mathematics and Statistics: Strengthen your understanding of linear algebra, calculus, probability, and statistics, as these are crucial for grasping ML algorithms.
 
