@@ -10,7 +10,7 @@
 - [Ph.D. Applications FAQ](https://docs.google.com/document/d/1lT-bsIP0GKfh8l5sQnM2hCzzR9prt-QLx16rimUOdIM/edit)
 
 ## Advice for early-career Ph.D. in CS
-- [How to get started in ML Research]()
+- [How to get started in ML Research](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/How-to-get-started-in-ML-Research)
 - [3 qualities of successful Ph.D. students
 ](https://matt.might.net/articles/successful-phd-students/)
 - [How to Have a Bad Career
