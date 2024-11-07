@@ -37,7 +37,7 @@ Learn more guidelines about what is a good research in this [group discussion](h
 ## 6. Start Small
 **Pilot Studies:** Begin with synthetic data, smaller scale experiments to test your ideas. This can help refine your approach and build your confidence.
 
-**Collaborate:** If possible, find a mentor (a PhD student or a postdoc) or collaborate with peers who have experience ML research. They can provide guidance, resources, and feedback.
+**Collaborate:** If possible, find a mentor (a senior PhD student or a postdoc) or collaborate with peers who have experience ML research. They can provide guidance, resources, and feedback.
 
 ## 7. Build Skills and Tools
 
