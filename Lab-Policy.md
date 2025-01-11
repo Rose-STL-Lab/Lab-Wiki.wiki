@@ -69,15 +69,14 @@ Our group has access to various high-performance computing allocations and compu
 
 ## Work Modality 
 
-Hybrid work modality is allowed. There is no strict requirement to work in the office except for weekly in-person group meetings.
+Hybrid work modality is allowed. There is no strict requirement to work in the lab except for weekly in-person group meetings.
 You can work from home or any place you prefer as long as we make progress in research! However, research has found that there are multiple benefits of working in office 
 
-* **Social Wellbeing**. In-person interaction is an important component of human needs.  Research demonstrates that if we don’t have adequate time face-to-face, we experience declines in wellbeing and feel a lack of motivation. Working in office also creates a sense of belonging and reduce tech fatigue.
+* **Social Wellbeing**. In-person interaction is an important component of human needs.  Research demonstrates that if we don’t have adequate time face-to-face, we experience declines in wellbeing and feel a lack of motivation. Working in the lab also creates a sense of belonging and sets the foundation to build great friendships with your lab mates.
 
-* **Improved Productivity**. Sociologically, the easiest way that we learn is through watching others. Research has found that face-to-face meetings are 34 times more effective than emails.  Working in the lab allows you to pair programming, derive mathematics,  brainstorm more effectively. 
+* **Improved Productivity**. Sociologically, the easiest way that we learn is through watching others. Research has found that face-to-face meetings are 34 times more effective than emails.  Working in the lab allows you to pair programming, derive mathematics,  brainstorm more effectively.  Video conferencing and slacking allow efficient communication, but in-person interactions create a different level of collaboration that can spark unique and ground-breaking ideas.
 
-* **Career Growth**. 
-
+* **Career Growth**. Being in the lab provides you with an opportunity to build your social capital, but also to be on the radar screen of and in recent memory of your PI and mentors who may be thinking about expanding their team or promoting key talent. It increases the opportunity for on-the-job training and face time with your PI or mentors.
 ## Communication
 
 Our group uses several channels of communication. You are expected to participate in all of them. 
