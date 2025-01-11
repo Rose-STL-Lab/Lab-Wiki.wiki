@@ -70,7 +70,13 @@ Our group has access to various high-performance computing allocations and compu
 ## Work Modality 
 
 Hybrid work modality is allowed. There is no strict requirement to work in the office except for weekly in-person group meetings.
-You can work from home or any place you prefer as long as we make progress in research!
+You can work from home or any place you prefer as long as we make progress in research! However, research has found that there are multiple benefits of working in office 
+
+* **Social Wellbeing**. In-person interaction is an important component of human needs.  Research demonstrates that if we don’t have adequate time face-to-face, we experience declines in wellbeing and feel a lack of motivation. Working in office also creates a sense of belonging and reduce tech fatigue.
+
+* **Improved Productivity**. Sociologically, the easiest way that we learn is through watching others. Research has found that face-to-face meetings are 34 times more effective than emails.  Working in the lab allows you to pair programming, derive mathematics,  brainstorm more effectively. 
+
+* **Career Growth**. 
 
 ## Communication
 
