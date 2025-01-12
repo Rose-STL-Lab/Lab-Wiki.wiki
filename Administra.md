@@ -1,3 +1,4 @@
+## Group Structure
 **Lab Admin**: Stefani Hopkins <sthopkins@ucsd.edu>
 
 **Fund Manager**: Thomas Bernal <tebernal@ucsd.edu>
