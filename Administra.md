@@ -1,4 +1,4 @@
-## Group Structure
+## Lab Information
 **Lab Admin**: Stefani Hopkins <sthopkins@ucsd.edu>
 
 **Fund Manager**: Thomas Bernal <tebernal@ucsd.edu>
@@ -7,10 +7,8 @@
 
 **Lab Location**: CSE 3240
 
-## Getting around UCSD
-- [The Real UCSD:Tips and Advice](https://docs.google.com/document/d/1sCIS-4ri1eGLZVwUCJZ-CyRqoDuiUCM_Mp1UUdJcxVk/edit?usp=sharing)
-
-##  Laptop Purchasing 
+## Purchasing Equipment 
+- Obtain Rose's approval on the equipment that you want to purchase
 - Find the equipment specs satisfying the budget
 - Use student discounts if you qualify 
 - Email admin with equipment specs and purchase page
@@ -26,7 +24,7 @@
 - Create a Google calendar invite for the talk with a hybrid option
 - Send meeting reminders at least 1 day before the visit 
 
-## Reading Group Organizing
+## Organizing Reading Group
 - Send out a Doodle to figure out the reading group time 
 - Send a Google doc to gather paper suggestions
 - Figure out the paper presentation schedule
@@ -60,3 +58,5 @@
 - Use Admin email <roseyu-admin@ucsd.edu> for your applications
 - Contact Rose's Admin <sthopkins@ucsd.edu> for any follow-up questions
 
+## Getting around UCSD
+- [The Real UCSD:Tips and Advice](https://docs.google.com/document/d/1sCIS-4ri1eGLZVwUCJZ-CyRqoDuiUCM_Mp1UUdJcxVk/edit?usp=sharing)
