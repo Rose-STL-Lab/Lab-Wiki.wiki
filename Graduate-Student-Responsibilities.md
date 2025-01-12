@@ -16,4 +16,6 @@ Grad students have a complex range of responsibilities to manage. Learning to de
 
 * **Publicize Your research**: You are encouraged to publicize your research after it has been published. You can promote your work through social media, technical talks, blog posts and other platforms. Please check in with Rose before you accept an invitation to give a talk. You are encouraged to write a blog post about your published papers on [UCSD Machine Learning Blog](https://ucsdml.github.io/).
 
+* **Contribute to the Group**: As a core member of the group, your contribution is critical. There are many roles in the group that we need to maintain to ensure a healthy and productive learning environment. Each student has a specific role to contribute. Please go the [Administra](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Administra) page for roles in the group.
+
 * **Ask Questions**! If something is unclear to you–either a science question or a procedural/administrative issue–it is your responsibility to speak up.
