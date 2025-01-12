@@ -8,12 +8,12 @@
 **Lab Location**: CSE 3240
 
 ## Group Roles
-- Code Chair: Sumanth Varambally
-- Comm Chair: Salva Cachay
-- Server Chair: Zihao Zhou/Brooks Niu
-- Social Chair: Sophia Sun/Aysin Tumay
-- Research Chair: Jianke Yang
-- Academic Chair: Bo Zhao
+- Product Chair (Codebase, publication, etc): Sumanth Varambally
+- Comm Chair (Social media, blog post): Salva Cachay
+- Infra Chair (Server maintenance): Zihao Zhou/Brooks Niu
+- Social Chair (Group events, morale building): Sophia Sun/Aysin Tumay
+- Academic Chair (Reading group, visitor hosting): Jianke Yang
+- Conference Chair (Co-organize academic conferences/ workshops): Bo Zhao
 
 ## Purchasing Equipment 
 - Obtain Rose's approval on the equipment that you want to purchase
