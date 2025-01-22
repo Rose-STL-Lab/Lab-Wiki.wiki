@@ -51,7 +51,7 @@ For stand-up meeting (stum), you can present your updates every week _before Mon
 Followed by detailed experimental findings and difficulties, possible hypothesis and suggested solutions. If you have figures or tables that you have collected from your research, that would be plus! 
 
 #### Topic-Based
-For topic-based updates, you can present your updates every few weeks with the group. You should treat it as a short presentation about your research (20 minutes):
+For topic-based updates, you can present your updates every few weeks with the group. See the current [topic group](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Research-Topic-Subgroups). You should treat it as a short presentation about your research (20 minutes):
 * Provide a summary of your research project
 * Describe the state-of-the-art and the challenges 
 * Offer your solution and potential alternatives
