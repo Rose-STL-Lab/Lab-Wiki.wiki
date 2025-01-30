@@ -23,7 +23,7 @@ This is a quick checklist in terms of content, writing, and formatting before su
 - **Figures/Tables**
   - Refer to [Paper Visualization Code](https://colab.research.google.com/drive/1ZmIhLVfxbj6ATIBg97RBJhFNs-6QWrik#scrollTo=G9OXgSZTPBoQ) for examples of better figures
   - Use [Matplotlib Figure Guide](https://github.com/jbmouret/matplotlib_for_papers) for creating publication quality figures
-  - Add a detailed caption for all figures and tables, explain the content and the conclusion  
+  - Add a detailed caption for all figures and tables, summarize the content first with boldfaced text, followed by detailed description.  
   - Make sure all figures and tables are self-explanatory (readers can understand the figure without referring to the text)
 - **Supplemental Material**
   - Make sure your submitted codebase is anonymized, containing no direct reference to nautilus, roselab or other servers, no names of authors and no credentials
