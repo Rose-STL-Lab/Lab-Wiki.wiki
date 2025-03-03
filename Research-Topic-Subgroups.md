@@ -5,4 +5,4 @@ Jianke,  Brooks, Salva, Shrenik, Bo, Manu
 ## Uncertainty quantification
 Allen, Sophia, Esha, Zihao, Ninad.
 ## AI + Science and other applications.
-Aysin, Peter, Shub, Yadi, Jared/Aarti
+Aysin, Peter/Andrew, Shub, Yadi, Jared/Aarti
