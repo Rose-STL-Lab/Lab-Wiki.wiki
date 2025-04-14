@@ -1,5 +1,5 @@
 ## GENIE  / LLM
-Sumanth, Veera, Srika, Raymond, Howard
+Sumanth, Veera, Srika, Raymond, Luca
 ## Symmetry, Diffusion and Beyond
 Jianke,  Salva, Shrenik/Nishant, Bo, Manu
 ## Uncertainty quantification
