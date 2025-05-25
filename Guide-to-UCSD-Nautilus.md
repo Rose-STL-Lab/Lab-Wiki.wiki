@@ -10,9 +10,9 @@ Instead of creating pod config and build image manually, let the Toolbox automat
 ## Official Tutorial
 A quick (but maybe not optimal?) way to get started on nautilus. do these first.
 
-* [Quick start](https://ucsd-prp.gitlab.io/userdocs/start/quickstart/)
-* [GPU pods](https://ucsd-prp.gitlab.io/userdocs/running/gpu-pods/)
-* [ML/Jupyter pod tutorial](https://ucsd-prp.gitlab.io/userdocs/development/jupyterhub/) 
+* [Quick start](https://nrp.ai/documentation/)
+* [GPU pods](https://nrp.ai/documentation/userdocs/running/gpu-pods/)
+* [ML/Jupyter pod tutorial](https://nrp.ai/documentation/userdocs/jupyter/jupyter-pod/) 
 * [Very responsive IT support](https://element.nrp-nautilus.io/#/room/#general:matrix.nrp-nautilus.io)
 
 ## Data Transfer
