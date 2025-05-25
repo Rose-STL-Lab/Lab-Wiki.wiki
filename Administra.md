@@ -1,5 +1,5 @@
 ## Lab Information
-**Lab Admin**:  Stefani Hopkins <sthopkins@ucsd.edu> untill Mid June, then Nicholas Urioste <nurioste@ucsd.edu>
+**Lab Admin**:  Stefani Hopkins <sthopkins@ucsd.edu> until Mid June, then Nicholas Urioste <nurioste@ucsd.edu>
 
 **Fund Manager**: Thomas Bernal <tebernal@ucsd.edu>
 
