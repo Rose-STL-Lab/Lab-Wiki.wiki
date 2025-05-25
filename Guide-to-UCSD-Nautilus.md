@@ -44,7 +44,7 @@ Pods exist for 6 hours only, and will automatically shut down afterwards (you ca
 Jobs are useful for heavier tasks. 
 
 
-[This](https://pacificresearchplatform.org/userdocs/running/jobs/) tutorial guides you through running a batch job with code in a gitlab repo. Unlike github there isn't a size limit, so you could even dump your dataset in the gitlab repo if the dataset is small, to save you some trouble.   
+[This](https://nrp.ai/documentation/userdocs/running/jobs/) tutorial guides you through running a batch job with code in a gitlab repo. Unlike github there isn't a size limit, so you could even dump your dataset in the gitlab repo if the dataset is small, to save you some trouble.   
 ​
 I usually use this image:
 ​
