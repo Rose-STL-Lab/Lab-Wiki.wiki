@@ -66,7 +66,7 @@
 - > What made you stand out from the class
 - Send the draft letter to Rose <roseyu@ucsd.edu>
 - Use Admin email <roseyu-admin@ucsd.edu> for your applications
-- Contact Rose's Admin <sthopkins@ucsd.edu> for any follow-up questions
+- Contact Rose's Admin for any follow-up questions
 
 ## Getting around UCSD
 - [The Real UCSD:Tips and Advice](https://docs.google.com/document/d/1sCIS-4ri1eGLZVwUCJZ-CyRqoDuiUCM_Mp1UUdJcxVk/edit?usp=sharing)
