@@ -26,6 +26,7 @@
 - Coordinate with the visitor to identify the day and time of their visit 
 - Make a meeting schedule for their visit and share it with the group. See an [example schedule](https://docs.google.com/spreadsheets/d/1JTAqyRFuMDG-GLPJtuR2nyGNIuDNynlC4bS-pX4vqNY/edit?usp=sharing)
 - Collect RSVP information if the meeting schedule includes lunch or dinner 
+- If the visit includes meal, reach out to lab admin for assistance
 - Request a title/abstract/biosketch if the visitor is giving a talk
 - Send a talk announcement on Slack and via group email (roselab-g@ucsd.edu)
 - Book a conference room by emailing cse-rooms@ucsd.edu 
