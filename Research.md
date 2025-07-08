@@ -7,7 +7,8 @@
 ## Research Template
 - [Research Proposal Template](https://docs.google.com/document/d/18JL77YFr9bIIW5oNc6piONCpdnTeqNLaGU3IVRjmoAI/edit?usp=sharing)
 - [Research Paper Template](https://www.overleaf.com/read/mrtfwsrtfbjv#e24db9)
-- [Poster Template](https://www.overleaf.com/2975248322tfbnjrthccwt)
+- [Landscape Poster Template](https://www.overleaf.com/2975248322tfbnjrthccwt)
+- [Portrait Poster Template](https://www.overleaf.com/read/sgrfhcyydpcq#374816)
 - [Presentation Template](https://docs.google.com/presentation/d/1pZeoVm_3KUMrhhFEIAuULUaLhTH4w83lvn7s_Hvwizw/edit#slide=id.p)
 - [Short Video Example](https://slideslive.com/38990986/metalearning-dynamics-forecasting-using-task-inference?locale=de&ref=speaker-55009)
 
