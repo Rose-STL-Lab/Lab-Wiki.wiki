@@ -1,8 +1,8 @@
-## GENIE  / LLM
-Sumanth, Veera, Srika, Raymond, Luca
+## LLM / GENIE 
+Sumanth, Marshall, Raymond, Vivian, Ian/Philip/Max,  Chloe/Yadi
 ## Symmetry, Diffusion and Beyond
-Jianke,  Salva, Shrenik/Nishant, Bo, Manu
+Jianke/Genie,  Salva, Bo, Alex, Manu, Patrick/Keyi
 ## Uncertainty quantification
-Allen,  Brooks, Sophia, Esha, Zihao, Ninad.
+Brooks/Rahman, Sophia, Esha, Zihao, Ninad, 
 ## AI + Science and other applications.
-Aysin, Peter/Andrew, Shub, Yadi, Aarti
+Aysin, Andrew, Nicholas/Jared, Yadi/Zach/Lucas, Partham/Aarti
