@@ -1,5 +1,5 @@
 ## Lab Information
-**Lab Admin**:  Nicholas Urioste <nurioste@ucsd.edu>
+**Lab Admin**:  Stefani Hopkins <nurioste@ucsd.edu>
 
 **Fund Manager**: Thomas Bernal <tebernal@ucsd.edu>
 
