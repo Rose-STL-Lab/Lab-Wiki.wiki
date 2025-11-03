@@ -1,5 +1,5 @@
 ## LLM / GENIE 
-Sumanth/Marshall, Vivian, Ian/Philip/Max,  Chloe/Yadi
+Sumanth/Marshall, Vivian, Ian/Philip,  Chloe/Yadi
 ## Symmetry, Diffusion and Beyond
 Jianke,  Salva, Bo, Alex, Patrick/Keyi
 ## Uncertainty quantification
