@@ -1,7 +1,7 @@
 ## LLM / GENIE 
 Sumanth/Marshall, Vivian, Ian/Philip, Yadi
 ## Symmetry, Diffusion and Beyond
-Jianke,  Salva, Bo, Alex, Chloe, Patrick/Keyi
+Jianke/Ohm  Salva, Bo, Alex, Chloe, Patrick/Keyi
 ## Uncertainty quantification
 Brooks/Rahman, Sophia, Esha, Zihao, Ninad, 
 ## AI + Science and other applications.
