@@ -3,6 +3,6 @@ Sumanth/Marshall, Vivian, Ian/Philip, Yadi
 ## Symmetry, Diffusion and Beyond
 Jianke/Ohm,  Salva, Bo, Alex, Chloe, Patrick/Keyi
 ## Uncertainty quantification
-Brooks/Rahman, Sophia, Esha, Zihao, Ninad, Hansen (temp)
+Brooks/Rahman, Sophia, Esha, Zihao, Ninad
 ## AI + Science and other applications.
-Aysin, Andrew, Nicholas/Jared, Yadi/Zach/Lucas, Partham/Aarti
+Aysin, Andrew, Nicholas/Jared, Yadi/Zach/Lucas, Partham/Aarti, Hansen (temp)
