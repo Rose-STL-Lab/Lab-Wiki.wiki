@@ -1,5 +1,5 @@
 ## Lab Information
-**Lab Admin**:  ~~Stefani Hopkins <sthopkins@ucsd.edu>~~
+**Lab Admin**:  ~~Stefani Hopkins <sthopkins@ucsd.edu>~~ Zaray Aguilar <zaaguilar@ucsd.edu> Stefani is on leave Jan 2nd - March
 
 **Fund Manager**: Thomas Bernal <tebernal@ucsd.edu>
 
