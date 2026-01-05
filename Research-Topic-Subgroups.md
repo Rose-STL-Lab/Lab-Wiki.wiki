@@ -1,7 +1,7 @@
 ## LLM / GENIE 
 Sumanth/Marshall/Raymond, Vivian, Ian/Patrick/Keyi, Zihao
 ## Symmetry, Scientific Machine Learning
-Jianke/Ohm, Sharvaree, Bo, Aysin
+Jianke/Ohm, Sharvaree, Bo,  Salva, Aysin
 ## Generative Model,Uncertainty quantification  
 Brooks/Rahman, Alex, Hansen, Chloe
 ## AI4Science and other applications.
