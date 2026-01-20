@@ -1,5 +1,5 @@
 ## LLM / GENIE 
-Sumanth/Marshall/Raymond, Vivian, Ian/Patrick/Keyi, Zihao
+Sumanth/Marshall/Raymond, Vivian, Ian, Zihao
 ## Symmetry, Scientific Machine Learning
 Jianke/Ohm, Sharvaree, Bo,  Salva, Aysin
 ## Generative Model,Uncertainty quantification  
