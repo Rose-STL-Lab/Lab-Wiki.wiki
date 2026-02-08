@@ -1,4 +1,4 @@
-The following text is a summary of the group discussion on Feb 2nd, 2026
+The following description is a summary of the group discussion on Feb 2nd, 2026
 
 ## (1) Most important qualities of good research
 
