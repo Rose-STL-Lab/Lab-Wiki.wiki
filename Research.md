@@ -3,6 +3,7 @@
 - [Demystifying Good Research](https://bigaidream.gitbooks.io/tech-blog/content/2014/de-mystifying-good-research.html)
 - [How to Do Great Research](https://greatresearch.org/)
 - [Group Discussion: What is good research](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/What-is-good-research)
+- [Group Discussion: Research Quality and What Makes You Proud](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Group-Discussion:-Research-Quality-and-What-Makes-You-Proud)
 
 ## Research Template
 - [Research Proposal Template](https://docs.google.com/document/d/18JL77YFr9bIIW5oNc6piONCpdnTeqNLaGU3IVRjmoAI/edit?usp=sharing)
