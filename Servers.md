@@ -1,15 +1,5 @@
-## [CloudBank](https://www.cloudbank.org/) (Recommended for Summer Interns)
-- To request an account with your UCSD email, contact [Zihao](ziz244@ucsd.edu). You will receive a billing account link (e.g., https://www.cloudbank.org/billing-account/aws-12digits).
-- Log in to CloudBank using your UCSD account and Duo authentication.
-- Find the "PUBLIC CLOUD WEB CONSOLE LOGIN" button on your CloudBank dashboard and click it to log in to your assigned AWS account.
-- The recommended machines to spend credit on are A100-Azure or A10-AWS.
-- GPU speeds:
-  - A10 is approximately 1.8 times faster than 2080Ti.
-  - A100 is approximately 4.7 times faster.
-  - V100 is approximately 1.34 times faster.
-  - T4, P4, K80, P100 are all less than 0.5 times faster and are not recommended.
-- You can freely request 4xA10 or 1xA100, depending on your ML workloads. Before the deadline or when ready for batch running, you may request 4xA100.
-- Access [AWS](https://federation-proxy.cloudbank.org/aws) or [GCP](https://federation-proxy.cloudbank.org/gcp) through CloudBank.
+## ~~CloudBank~~ (Suspended)
+> **Note (Feb 2025):** CloudBank credits are depleted. All access has been suspended indefinitely. Do not request new accounts. See [LLM API Access](#llm-api-access) for current API credit status.
 
 ## UCSD Nautilus Clusters [Preferred]
 - Create an account with [Nautilus](https://portal.nrp-nautilus.io/)
@@ -63,9 +53,8 @@ For questions, contact Zihao (ziz244@ucsd.edu).
 
 ## Cloud Computing Resources
 
-- [Google Cloud Platform](https://cloud.google.com/)
-
-- [Amazon Web Service](https://awsconsole.ucsd.edu)
+- [Google Cloud Platform](https://cloud.google.com/) — credits depleted
+- [Amazon Web Service](https://awsconsole.ucsd.edu) — see [LLM API Access](#llm-api-access) for current status
 
 ## Access Northeastern roselab Clusters
 - Apply for a [sponsored account](https://my.ccs.neu.edu/account/apply)
