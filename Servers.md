@@ -45,7 +45,23 @@ See this set of docs and scripts and tips that are useful for using NERSC: [http
 - Use Bridge2/PSC for computation 
 - Contact Rose to approve your username 
 
-## Cloud Computing Resources 
+## LLM API Access
+
+To request access to lab LLM API resources, fill out the [LLM API Access Request Form](https://forms.gle/jf8ZpXeWvu4CnAtk9).
+
+**Current credit status (as of Feb 2025):**
+| Source | Status |
+|--------|--------|
+| AWS Bedrock (CloudBank) | Suspended — credits depleted |
+| OpenAI API | ~$282 remaining |
+| Google Cloud API | Credits depleted |
+| Lab AWS account | TBD |
+
+All requests require PI approval. PhD students supervised by Prof. Rose Yu are pre-approved; all others must obtain approval before submitting the form.
+
+For questions, contact Zihao (ziz244@ucsd.edu).
+
+## Cloud Computing Resources
 
 - [Google Cloud Platform](https://cloud.google.com/)
 
