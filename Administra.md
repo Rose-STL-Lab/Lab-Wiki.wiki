@@ -54,6 +54,11 @@
 - > Read [Fly America Act](https://www.gsa.gov/policy-regulations/policy/travel-management-policy-overview/fly-america-act) requirements
 - Read [Advice for Conference](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Advice#advice-for-conference-and-networking) to prepare for your conference travel
 
+## Visiting Student
+- Read the [lab policy](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Lab-Policy), especially [Research Topic](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Lab-Policy#research-topics) section.
+- Prepare a research proposal using the [template](https://docs.google.com/document/d/18JL77YFr9bIIW5oNc6piONCpdnTeqNLaGU3IVRjmoAI/edit?tab=t.0#heading=h.s6l76njb42f1) provided
+- Prepare a Google doc for the [Visitor Request Form](https://docs.google.com/document/d/1N_UjUqmMTzi1WWPrlT_EbIOCiFHJuc6Wa-lB8QfD2fs/edit?usp=sharing)
+
 ## Recommendation Letter
 - Email Rose <roseyu@ucsd.edu> to get approval 
 - If you participated in research projects, pls write a few paragraphs for your project in my lab. The paragraph should be in the third person pronouns. Describe in detail
