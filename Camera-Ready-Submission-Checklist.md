@@ -1,9 +1,11 @@
-Congratulations on your paper's acceptance for publication!!! It is a major achievement. Now it is time to prepare the camera ready so that your research can make a long-last impact to the field. Below is a curated checklist for your camera ready submission. 
+Congratulations on your paper's acceptance for publication!!! It is a major achievement. Now it is time to prepare the camera ready so that your research can make a long-last impact to the field. 
+
+Below is a curated checklist for your camera ready submission. 
 
 ## Reviewer Response
 
 - [ ] Re-read every reviewer comment and ensure each one is addressed in the revised paper
-- [ ] Document what changed and where (keep a personal log even if a response letter isn't required)
+- [ ] Add the additional results that you obtained during rebuttal to the revised paper
 - [ ] If you disagree with a comment and chose not to change something, note your reasoning
 
 ## Content & Writing
@@ -12,23 +14,21 @@ Congratulations on your paper's acceptance for publication!!! It is a major achi
 - [ ] Check that all claims match your final experimental results
 - [ ] Verify every number, table entry, and figure caption is accurate
 - [ ] Ensure references are complete (no "arXiv, 2024" when the paper has since been published at a venue)
-- [ ] Remove or replace any placeholder text ("TODO", "XX", "cite needed")
 
 ## Code & Reproducibility
 
 - [ ] Clean up and document your codebase (README, dependencies, example commands)
-- [ ] Open-source the code in a public repository
+- [ ] Open-source the code in Rose Lab Github repository following [code publishing guideline]()
 - [ ] Add the repository link in the paper abstract
 - [ ] Verify the repo link works and the code actually runs from a clean clone
 
 ## Formatting & Compliance
 
 - [ ] Use the correct camera-ready style file (not the review/submission version)
-- [ ] Add author names, affiliations, and acknowledgments (previously anonymized)
+- [ ] Add author names, affiliations, and [acknowledgments]()
 - [ ] Check page limits, including appendices, references, and supplementary material rules
 - [ ] Ensure all fonts are embedded in the PDF
 - [ ] Verify figures are legible when printed in grayscale
-- [ ] Check that the paper compiles cleanly with no LaTeX warnings about overflow, missing refs, etc.
 
 ## Figures & Tables
 
@@ -43,7 +43,7 @@ Congratulations on your paper's acceptance for publication!!! It is a major achi
 
 ## Approval & Submission
 
-- [ ] **Send the final PDF to Rose for approval, at least 1 week before the deadline**
+- [ ] Send the final overleaf project to Rose for approval, at least 1 week before the deadline
 - [ ] Incorporate any feedback from Rose before proceeding
 - [ ] Confirm all co-authors have reviewed and approved the final version
 - [ ] Upload to the submission portal and verify the PDF renders correctly on the portal's viewer
