@@ -18,7 +18,7 @@ Below is a curated checklist for your camera ready submission.
 ## Code & Reproducibility
 
 - [ ] Clean up and document your codebase (README, dependencies, example commands)
-- [ ] Open-source the code in Rose Lab Github repository following [code publishing guideline]()
+- [ ] Open-source the code in Rose Lab Github repository following [code publishing workflow](https://github.com/Rose-STL-Lab/sample_repo)
 - [ ] Add the repository link in the paper abstract
 - [ ] Verify the repo link works and the code actually runs from a clean clone
 
