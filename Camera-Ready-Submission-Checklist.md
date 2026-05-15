@@ -25,7 +25,7 @@ Below is a curated checklist for your camera ready submission.
 ## Formatting & Compliance
 
 - [ ] Use the correct camera-ready style file (not the review/submission version)
-- [ ] Add author names, affiliations, and [acknowledgments]()
+- [ ] Add author names, affiliations, and [acknowledgments](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Acknowledgment)
 - [ ] Check page limits, including appendices, references, and supplementary material rules
 - [ ] Ensure all fonts are embedded in the PDF
 - [ ] Verify figures are legible when printed in grayscale
