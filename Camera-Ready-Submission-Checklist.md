@@ -47,7 +47,7 @@ Below is a curated checklist for your camera ready submission.
 - [ ] Incorporate any feedback from Rose before proceeding
 - [ ] Confirm all co-authors have reviewed and approved the final version
 - [ ] Upload to the submission portal and verify the PDF renders correctly on the portal's viewer
-- [ ] Download the submitted version from the portal and do one last sanity check
+- [ ] Update the arxiv submission with the camera ready version of the paper if applicable.
 
 ---
 
