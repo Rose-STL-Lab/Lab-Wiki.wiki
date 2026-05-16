@@ -5,7 +5,7 @@
 Instead of creating pod config and build image manually, let the Toolbox automate the creation of environment and batch running experiments for you.
 - Zihao's [Toolbox](https://github.com/Rose-STL-Lab/Zihao-s-Toolbox)
 
-- Peter's `image:gitlab-registry.nrp-nautilus.io/r2zheng/torch-tf` with useful development packages (e.g. PyTorch, Tensorflow, Numpy, etc)
+- Select an appropriate [Docker](https://www.docker.com/) image. Ideally, you would pick an image that has the tools you need for your research, but this is not always going to be easy to find. You can explore pre-existing Docker images on [Docker Hub](https://hub.docker.com/) and find something that works best for you. A reasonable starting point could be the `pytorch/pytorch:2.11.0-cuda12.8-cudnn9-devel` image, which has CUDA 12.8 and PyTorch pre-installed. You can always install additional packages for your project through the startup-script when you configure your job config files.
  
 ## Official Tutorial
 A quick (but maybe not optimal?) way to get started on nautilus. do these first.
