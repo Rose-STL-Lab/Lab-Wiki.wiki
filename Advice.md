@@ -48,6 +48,7 @@ in Research/Academia](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.
 - [Geographic Visualization](https://www.wolfram.com/language/12/geographic-visualization/)
 - [How to Speak by Patrick Winston](https://www.youtube.com/watch?v=Unzc731iCUY&ab_channel=MITOpenCourseWare)
 - [Advice for Poster](https://www.scientifica.uk.com/neurowire/less-is-more-advice-for-keeping-your-poster-concise#:~:text=Use%20bullet%20points%20to%20reduce,short%20and%20your%20writing%20concise.)
+- [Past PhD Defense Presentation](https://drive.google.com/drive/folders/1-LMWTnXW433fKUFhCvFDZBaad60t8_Rs?usp=sharing)
 
 ## Advice for conference and networking
 - [Conference Guide](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Guide-to-Conference)
