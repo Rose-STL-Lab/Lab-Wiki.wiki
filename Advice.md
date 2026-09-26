@@ -40,7 +40,7 @@ in Research/Academia](https://people.eecs.berkeley.edu/~pattrsn/talks/BadCareer.
 
 ## Policy for camera ready 
 - [Camera ready code review process](https://github.com/Rose-STL-Lab/sample_repo)
-- [Camera ready submission check list]()
+- [Camera ready submission check list](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Camera-Ready-Submission-Checklist)
 
 ## Advice for presentation
 - [Speaker Training](https://drive.google.com/drive/folders/1pCzjGfyQ6lQZ2p9DK8ECbIwQe6TLH7IC?usp=sharing)
