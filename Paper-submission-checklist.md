@@ -87,5 +87,14 @@ This is a quick checklist in terms of content, writing, and formatting before su
   - Use ``\label`` with ``\ref`` for cross-reference of figures/tables
   - Use ``\label`` with ``\eqref`` for cross-reference of equations 
 
+## AI Assistance 
+- **Usage**
+  - Use of AI tools for editing and polishing is allowed 
+  - You should still be the one writing the key messages 
+  - Watch out for hallucinated references and facts
+- **Disclosure**
+  - Follow the conference policy for AI use disclosure
+  - If there is no requirement, you should always disclose your AI use
+  - Human creativity becomes especially precious in the AI era
 
 
