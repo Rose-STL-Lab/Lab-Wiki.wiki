@@ -41,9 +41,14 @@ Below is a curated checklist for your camera ready submission.
 - [ ] Prepare any required supplementary files (appendix, code, datasets, videos)
 - [ ] Ensure supplementary material follows the venue's format and size guidelines
 
+## Poster and Video Presentation
+- [ ] Read the [advice for presentation](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Advice#advice-for-presentation) for making presentation materials
+- [ ] Draft the poster using [research template](https://github.com/Rose-STL-Lab/Lab-Wiki/wiki/Research#research-template)
+- [ ] Ensure the format and the style of the presentation follows the venue's requirement 
+
 ## Approval & Submission
 
-- [ ] Send the final overleaf project to Rose for approval, at least 1 week before the deadline
+- [ ] Send the final overleaf project and poster/video to Rose for approval, at least 1 week before the deadline
 - [ ] Incorporate any feedback from Rose before proceeding
 - [ ] Confirm all co-authors have reviewed and approved the final version
 - [ ] Upload to the submission portal and verify the PDF renders correctly on the portal's viewer
